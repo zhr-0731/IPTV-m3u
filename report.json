@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-30 07:13:08",
+  "update_time": "2026-12-31 07:27:31",
   "source1": {
     "name": "iptv4 (央视频道/卫视频道/地方频道)",
-    "remote_total": 309,
-    "remote_target": 192,
-    "active_before": 278,
+    "remote_total": 298,
+    "remote_target": 183,
+    "active_before": 277,
     "active_after": 277,
     "dead": 213,
     "new_added": 0,
@@ -12,11 +12,11 @@
   },
   "source2": {
     "name": "iptv-org (国际频道)",
-    "remote_total": 10426,
-    "active_before": 12736,
-    "active_after": 9896,
-    "dead": 13919,
-    "new_added": 0,
-    "total": 9896
+    "remote_total": 10497,
+    "active_before": 9896,
+    "active_after": 10052,
+    "dead": 13850,
+    "new_added": 156,
+    "total": 10052
   }
 }
