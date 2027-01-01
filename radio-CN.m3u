@@ -93,7 +93,7 @@ https://antares.dribbcast.com/proxy/cpop?mp=/s
 https://antares.dribbcast.com/proxy/apop?mp=/s
 #EXTINF:-1 tvg-name="BIG BIG MIX – 乐享音乐 标清" group-title="oldies" country="China" language="chinese" codec="MP3",BIG BIG MIX – 乐享音乐 标清 - China
 https://lhttp-hw.qtfm.cn/live/4913/64k.mp3
-#EXTINF:-1 tvg-name="BIG BIG MIX – 乐享音乐 标清（HLS）" group-title="oldies" country="China" language="chinese" codec="UNKNOWN",BIG BIG MIX – 乐享音乐 标清（HLS） - China
+#EXTINF:-1 tvg-name="BIG BIG MIX – 乐享音乐 标清（HLS）" group-title="oldies" country="China" language="chinese" codec="AAC",BIG BIG MIX – 乐享音乐 标清（HLS） - China
 https://ls-hw.qtfm.cn/live/4913.m3u8
 #EXTINF:-1 tvg-logo="https://new.brg-radio.com/wp-content/uploads/2022/10/cropped-65-1.png" tvg-name="Bridge Radio - BEATS E.D.M." group-title="edm" country="China" language="english" bitrate="192" codec="AAC+",Bridge Radio - BEATS E.D.M. - China - 192kbps
 https://das-edge14-live365-dal02.cdnstream.com/a19203_2
@@ -127,6 +127,8 @@ https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=aud
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv5_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1 tvg-name="Bunibear 一" group-title="bunibear" country="China" language="chinese\,english" codec="MP3",Bunibear 一 - China
 https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&raw=1
+#EXTINF:-1 tvg-name="Cangzhou Traffic Broadcasting 93.8" group-title="traffic" country="China" language="chinese" codec="MP3",Cangzhou Traffic Broadcasting 93.8 - China
+https://lhttp.qingting.fm/live/3954/64k.mp3
 #EXTINF:-1 tvg-name="Canton Traffic Radio" group-title="China" country="China" language="chinese" codec="AAC",Canton Traffic Radio - China
 http://ls.qingting.fm/live/4955.m3u8
 #EXTINF:-1 tvg-logo="https://www.classicartsshowcase.org/cas/wp-content/themes/cas/images/logo.png" tvg-name="CAS美国经典艺术展播" group-title="China" country="China" language="english" codec="AAC\,H.264",CAS美国经典艺术展播 - China
@@ -407,7 +409,9 @@ https://stream.zeno.fm/seq238fmesytv
 https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d
 #EXTINF:-1 tvg-name="Hubei Chutian Traffic Broadcasting 92.7" group-title="news" country="China" language="chinese" bitrate="230" codec="AAC",Hubei Chutian Traffic Broadcasting 92.7 - China - 230kbps
 http://satellitepull.cnr.cn/live/wx32hubctjtgb/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Jiangsu+News&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Jiangsu News" group-title="China" country="China" language="chinese" codec="UNKNOWN",Jiangsu News - China
+#EXTINF:-1 tvg-name="Huizhou Music Broadcasting 90.7" group-title="China" country="China" language="chinese" codec="MP3",Huizhou Music Broadcasting 90.7 - China
+https://lhttp.qtfm.cn/live/5021523/64k.mp3
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Jiangsu+News&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Jiangsu News" group-title="China" country="China" language="chinese" codec="AAC",Jiangsu News - China
 https://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Jiaxing+News&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Jiaxing News" group-title="China" country="China" language="chinese" codec="MP3",Jiaxing News - China
 https://lhttp.qingting.fm/live/1154/64k.mp3
@@ -415,29 +419,29 @@ https://lhttp.qingting.fm/live/1154/64k.mp3
 https://lhttp.qingting.fm/live/3977/64k.mp3
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Jinlin+Village&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Jinlin Village（HLS）" group-title="China" country="China" language="chinese" codec="AAC",Jinlin Village（HLS） - China
 https://ls-hw.qtfm.cn/live/3977.m3u8
-#EXTINF:-1 tvg-name="Kaihwa TV" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kaihwa TV - China
+#EXTINF:-1 tvg-name="Kaihwa TV" group-title="China" country="China" language="chinese" codec="AAC\,H.264",Kaihwa TV - China
 http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
-#EXTINF:-1 tvg-logo="https://media2.fishtank.my/stations/astro-kbs-world/updated/square_md.png" tvg-name="KBS韩国国际广播电台" group-title="international" country="China" language="chinese" bitrate="127" codec="AAC",KBS韩国国际广播电台 - China - 127kbps
+#EXTINF:-1 tvg-logo="https://media2.fishtank.my/stations/astro-kbs-world/updated/square_md.png" tvg-name="KBS韩国国际广播电台" group-title="international" country="China" language="chinese" bitrate="129" codec="AAC",KBS韩国国际广播电台 - China - 129kbps
 https://api.xmgspace.me/api/kbs-stream/
 #EXTINF:-1 tvg-name="Kiangsi Financial Radio" group-title="China" country="China" language="chinese" codec="MP3",Kiangsi Financial Radio - China
 http://lhttp.qingting.fm/live/5021665/64k.mp3
 #EXTINF:-1 tvg-name="Kiangsi Tourist Radio" group-title="China" country="China" language="chinese" codec="MP3",Kiangsi Tourist Radio - China
 http://lhttp.qingting.fm/live/20133/64k.mp3
-#EXTINF:-1 tvg-name="Kiangsu Classical Music Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Classical Music Radio - China
+#EXTINF:-1 tvg-name="Kiangsu Classical Music Radio" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kiangsu Classical Music Radio - China
 http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8
 #EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Finance Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Finance Radio - China
 http://lzlive.vojs.cn/caijing/92/live.m3u8
 #EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu General News Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu General News Radio - China
 http://lzlive.vojs.cn/rTyLc36/92/live.m3u8
-#EXTINF:-1 tvg-name="Kiangsu Health Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Health Radio - China
+#EXTINF:-1 tvg-name="Kiangsu Health Radio" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kiangsu Health Radio - China
 http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8
-#EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Literature & Art Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Literature & Art Radio - China
+#EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Literature & Art Radio" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kiangsu Literature & Art Radio - China
 http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8
-#EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Music Radio" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kiangsu Music Radio - China
+#EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Music Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Music Radio - China
 http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8
 #EXTINF:-1 tvg-name="Kiangsu News Radio" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kiangsu News Radio - China
 http://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8
-#EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Story Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Story Radio - China
+#EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="Kiangsu Story Radio" group-title="China" country="China" language="chinese" codec="UNKNOWN",Kiangsu Story Radio - China
 http://lzlive.vojs.cn/rWjyus9/92/live.m3u8
 #EXTINF:-1 tvg-name="Kiangsu Traffic Radio" group-title="China" country="China" language="chinese" codec="AAC",Kiangsu Traffic Radio - China
 http://lzlive.vojs.cn/4TaHTeL/92/live.m3u8
@@ -493,6 +497,8 @@ https://cn.onfm.org/audio/stream
 http://lhttp.qingting.fm/live/5022434/64k.mp3
 #EXTINF:-1 tvg-name="Phate Radio 飛特電台 - anime\, games and pop" group-title="anime" country="China" language="chinese" bitrate="192" codec="MP3",Phate Radio 飛特電台 - anime\, games and pop - China - 192kbps
 https://phate.io/listen
+#EXTINF:-1 tvg-name="Pingding Comprehensive Broadcasting 101.1" group-title="variety" country="China" language="chinese" codec="MP3",Pingding Comprehensive Broadcasting 101.1 - China
+https://lhttp.qingting.fm/live/5022407/64k.mp3
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=PlayFM+89.7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="PlayFM 89.7" group-title="China" country="China" language="chinese" codec="AAC",PlayFM 89.7 - China
 https://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8
 #EXTINF:-1 tvg-name="Radio 7 Tazas de Molina FM" group-title="baladas cumbia 70 80 varios" country="China" language="español chile" bitrate="128" codec="AAC+",Radio 7 Tazas de Molina FM - China - 128kbps
@@ -527,7 +533,7 @@ https://stream.zeno.fm/txtltqtgns3vv
 https://stream.zeno.fm/afh4crom56mvv
 #EXTINF:-1 tvg-name="SDBA Classics 94.7 Shanghai" group-title="classical" country="China" language="mandarin" codec="MP3",SDBA Classics 94.7 Shanghai - China
 https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196
-#EXTINF:-1 tvg-name="Shandong RGD Life Channel" group-title="mandopop" country="China" language="chinese" bitrate="161" codec="AAC",Shandong RGD Life Channel - China - 161kbps
+#EXTINF:-1 tvg-name="Shandong RGD Life Channel" group-title="mandopop" country="China" language="chinese" bitrate="158" codec="AAC",Shandong RGD Life Channel - China - 158kbps
 https://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://www.fm101.cn/template/conch/asset/img/ico.png" tvg-name="Shanghai FM 101 上海动感101" group-title="China" country="China" language="chinese" codec="MP3",Shanghai FM 101 上海动感101 - China
 https://lhttp.qingting.fm/live/274/64k.mp3
@@ -639,7 +645,7 @@ https://stream.zeno.fm/m3rh225sgm8uv
 http://live.wjyanghu.com/live/CH2.m3u8
 #EXTINF:-1 tvg-name="Wukin Metro Radio" group-title="kiangsu" country="China" language="chinese" codec="AAC",Wukin Metro Radio - China
 http://live.wjyanghu.com/live/CH6.m3u8
-#EXTINF:-1 tvg-name="Wukin News TV" group-title="hls video" country="China" language="chinese" codec="AAC\,H.264",Wukin News TV - China
+#EXTINF:-1 tvg-name="Wukin News TV" group-title="hls video" country="China" language="chinese" codec="UNKNOWN",Wukin News TV - China
 http://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 tvg-name="Wuyi News TV" group-title="China" country="China" language="chinese" codec="AAC\,H.264",Wuyi News TV - China
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
@@ -653,11 +659,15 @@ https://ls-hw.qtfm.cn/live/1683.m3u8
 https://lhttp.qingting.fm/live/1682/64k.mp3
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Yantai+News&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Yantai News（HLS）" group-title="China" country="China" language="chinese" codec="AAC",Yantai News（HLS） - China
 https://ls-hw.qtfm.cn/live/1682.m3u8
+#EXTINF:-1 tvg-name="Yili Traffic Music Broadcasting 105.9" group-title="traffic" country="China" language="chinese" codec="MP3",Yili Traffic Music Broadcasting 105.9 - China
+https://lhttp.qtfm.cn/live/5022689/64k.mp3
 #EXTINF:-1 tvg-name="Yili Uighur Radio 603/95.3" group-title="news" country="China" language="uighur\,uyghur" codec="MP3",Yili Uighur Radio 603/95.3 - China
 http://lhttp.qingting.fm/live/5022688/64k.mp3
+#EXTINF:-1 tvg-name="Yongzhou News Comprehensive Broadcasting 94.8" group-title="news" country="China" language="chinese" codec="AAC",Yongzhou News Comprehensive Broadcasting 94.8 - China
+https://live.xmcdn.com/live/2634/64.m3u8
 #EXTINF:-1 tvg-name="Yunho TV" group-title="China" country="China" language="chinese" codec="AAC\,H.264",Yunho TV - China
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
-#EXTINF:-1 tvg-name="Yurao Culture TV" group-title="chekiang" country="China" language="chinese" codec="AAC\,H.264",Yurao Culture TV - China
+#EXTINF:-1 tvg-name="Yurao Culture TV" group-title="chekiang" country="China" language="chinese" codec="UNKNOWN",Yurao Culture TV - China
 http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 #EXTINF:-1 tvg-name="Yurao News TV" group-title="chekiang" country="China" language="chinese" codec="AAC\,H.264",Yurao News TV - China
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
@@ -675,7 +685,7 @@ https://ls-hw.qtfm.cn/live/4524.m3u8
 https://lhttp.qingting.fm/live/4866/64k.mp3
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Zhejiang+Music+FM+Livelihood&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Zhejiang Music FM Livelihood" group-title="China" country="China" language="chinese" codec="MP3",Zhejiang Music FM Livelihood - China
 https://lhttp.qingting.fm/live/4521/64k.mp3
-#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Zhejiang+Music+FM+Livelihood&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Zhejiang Music FM Livelihood（HLS）" group-title="China" country="China" language="chinese" codec="UNKNOWN",Zhejiang Music FM Livelihood（HLS） - China
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Zhejiang+Music+FM+Livelihood&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Zhejiang Music FM Livelihood（HLS）" group-title="China" country="China" language="chinese" codec="AAC",Zhejiang Music FM Livelihood（HLS） - China
 https://ls-hw.qtfm.cn/live/4521.m3u8
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Zhejiang+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Zhejiang Music（HLS）" group-title="China" country="China" language="chinese" codec="AAC",Zhejiang Music（HLS） - China
 https://ls-hw.qtfm.cn/live/4866.m3u8
@@ -719,7 +729,7 @@ http://lhttp.qingting.fm/live/275/64k.mp3
 http://lhttp.qingting.fm/live/266/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/48/1641437453117_JxQnTn1vv.jpeg" tvg-name="上海交通广播 FM105.7" group-title="China" country="China" language="chinese" codec="MP3",上海交通广播 FM105.7 - China
 https://lhttp-hw.qtfm.cn/live/266/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/48/1641437453117_JxQnTn1vv.jpeg" tvg-name="上海交通广播 FM105.7（HLS）" group-title="China" country="China" language="chinese" codec="UNKNOWN",上海交通广播 FM105.7（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/48/1641437453117_JxQnTn1vv.jpeg" tvg-name="上海交通广播 FM105.7（HLS）" group-title="China" country="China" language="chinese" codec="AAC",上海交通广播 FM105.7（HLS） - China
 https://ls-hw.qtfm.cn/live/266.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1679640382475_91nNw0Shg.png" tvg-name="上海天气台" group-title="information" country="China" language="chinese" codec="MP3",上海天气台 - China
 https://lhttp.qtfm.cn/live/20500176/64k.mp3
@@ -781,7 +791,7 @@ https://l.cztvcloud.com/channels/lantian/SXshangyuaud/128k.m3u8
 http://stream3.jlntv.cn/dfgb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.smg.cn/favicon.ico" tvg-name="东方卫视伴音" group-title="China" country="China" language="chinese" codec="AAC",东方卫视伴音 - China
 https://piccpndali.v.myalicdn.com/audio/dongfang_2.m3u8
-#EXTINF:-1 tvg-name="东方购物" group-title="China" country="China" language="chinese" bitrate="1179" codec="AAC\,H.264",东方购物 - China - 1179kbps
+#EXTINF:-1 tvg-name="东方购物" group-title="China" country="China" language="chinese" bitrate="1154" codec="AAC\,H.264",东方购物 - China - 1154kbps
 http://ocj2.kksmg.com/ocj2/ocj2.m3u8
 #EXTINF:-1 tvg-logo="https://thmr.yunmoan.cn/././icons/icon-512.png" tvg-name="东方音乐电台 THMR" group-title="japanese" country="China" bitrate="320" codec="MP3",东方音乐电台 THMR - China - 320kbps
 https://radio.yunmoan.cn/radio/touhou/320k
@@ -845,7 +855,7 @@ https://ls-hw.qtfm.cn/live/20005/64k.m3u8
 https://ls-hw.qtfm.cn/live/20005/64k.m3u8?format=aac
 #EXTINF:-1 tvg-name="临朐人民广播电台" group-title="news" country="China" language="chinese" codec="MP3",临朐人民广播电台 - China
 https://lhttp.qingting.fm/live/20500033/64k.mp3
-#EXTINF:-1 tvg-name="临江县综合广播" group-title="news" country="China" language="chinese" codec="AAC",临江县综合广播 - China
+#EXTINF:-1 tvg-name="临江县综合广播" group-title="news" country="China" language="chinese" codec="UNKNOWN",临江县综合广播 - China
 http://stream9.jlntv.cn/aac_linjianggb/sd/live.m3u8
 #EXTINF:-1 tvg-logo="https://imagev2.xmcdn.com/group44/M09/7F/9F/wKgKjFsHqJOQeBmpAAK5tP5I6ek330.jpg!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios" tvg-name="临汾交通文艺广播" group-title="traffic information" country="China" language="chinese" codec="AAC",临汾交通文艺广播 - China
 https://live.ximalaya.com/radio-first-page-app/live/2515/64.m3u8?transcode=ts
@@ -877,7 +887,7 @@ https://ls-hw.qtfm.cn/live/3992/64k.m3u8?format=aac
 https://ls-hw.qtfm.cn/live/3992/64k.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2024/0102/20240102111825.png" tvg-name="临沂音乐科教广播" group-title="China" country="China" language="chinese" codec="MP3",临沂音乐科教广播 - China
 https://lhttp-hw.qtfm.cn/live/4017/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2024/0102/20240102111825.png" tvg-name="临沂音乐科教广播（HLS）" group-title="China" country="China" language="chinese" codec="UNKNOWN",临沂音乐科教广播（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2024/0102/20240102111825.png" tvg-name="临沂音乐科教广播（HLS）" group-title="China" country="China" language="chinese" codec="AAC",临沂音乐科教广播（HLS） - China
 https://ls-hw.qtfm.cn/live/4017.m3u8
 #EXTINF:-1 tvg-name="临海人民广播电台" group-title="news" country="China" language="chinese" codec="MP3",临海人民广播电台 - China
 http://lhttp.qingting.fm/live/5022437/64k.mp3
@@ -1011,7 +1021,7 @@ https://gbw.ynradio.cn/radio/jjgb.stream/playlist.m3u8
 https://ls-hw.qtfm.cn/live/1927/64k.m3u8?format=aac
 #EXTINF:-1 tvg-name="云南经济广播（HLS）" group-title="lifestyle" country="China" language="chinese" codec="AAC\,H.264",云南经济广播（HLS） - China
 https://ls-hw.qtfm.cn/live/1927/64k.m3u8
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2020/0325/20200325122958.jpeg" tvg-name="云南音乐广播" group-title="China" country="China" language="chinese" bitrate="129" codec="AAC",云南音乐广播 - China - 129kbps
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2020/0325/20200325122958.jpeg" tvg-name="云南音乐广播" group-title="China" country="China" language="chinese" bitrate="128" codec="AAC",云南音乐广播 - China - 128kbps
 https://gbw.ynradio.cn/radio/yygb.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="云南音乐广播" group-title="China" country="China" language="chinese" codec="MP3",云南音乐广播 - China
 https://lhttp.qtfm.cn/live/1929/64k.mp3
@@ -1085,7 +1095,7 @@ https://lhttp.qtfm.cn/live/20500171/64k.mp3
 https://ls-hw.qtfm.cn/live/20500171/64k.m3u8?format=aac
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1676441572126_C9qHTJD8J.png" tvg-name="体坛速听（HLS）" group-title="information" country="China" language="chinese" codec="AAC\,H.264",体坛速听（HLS） - China
 https://ls-hw.qtfm.cn/live/20500171/64k.m3u8
-#EXTINF:-1 tvg-name="余姚广播" group-title="China" country="China" language="chinese" codec="UNKNOWN",余姚广播 - China
+#EXTINF:-1 tvg-name="余姚广播" group-title="China" country="China" language="chinese" codec="AAC",余姚广播 - China
 http://l.cztvcloud.com/channels/lantian/SXyuyaoaud/128k.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2020/0228/20200228112858.png" tvg-name="佛冈电台" group-title="China" country="China" language="chinese" codec="MP3",佛冈电台 - China
 https://lhttp-hw.qtfm.cn/live/15318379/64k.mp3
@@ -1307,11 +1317,11 @@ https://ls-hw.qtfm.cn/live/1757.m3u8
 https://lhttp.qingting.fm/live/20342/64k.mp3
 #EXTINF:-1 tvg-name="十堰综合广播" group-title="news" country="China" language="chinese" codec="MP3",十堰综合广播 - China
 http://lhttp.qingting.fm/live/20338/64k.mp3
-#EXTINF:-1 tvg-name="千里之外" group-title="China" country="China" language="chinese" bitrate="400" codec="AAC\,H.264",千里之外 - China - 400kbps
+#EXTINF:-1 tvg-name="千里之外" group-title="China" country="China" language="chinese" bitrate="400" codec="UNKNOWN",千里之外 - China - 400kbps
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.hwadzan.tv/wp-content/uploads/2021/04/favicon.ico" tvg-name="华藏净宗弘化网净空老法师" group-title="China" country="China" language="chinese" codec="AAC\,H.264",华藏净宗弘化网净空老法师 - China
 https://vod.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_b828000.m3u8
-#EXTINF:-1 tvg-logo="https://www.hwadzan.tv/wp-content/uploads/2021/04/favicon.ico" tvg-name="华藏净宗弘化网多元文化台" group-title="China" country="China" language="chinese" bitrate="841" codec="AAC\,H.264",华藏净宗弘化网多元文化台 - China - 841kbps
+#EXTINF:-1 tvg-logo="https://www.hwadzan.tv/wp-content/uploads/2021/04/favicon.ico" tvg-name="华藏净宗弘化网多元文化台" group-title="China" country="China" language="chinese" bitrate="944" codec="AAC",华藏净宗弘化网多元文化台 - China - 944kbps
 https://js1.amtb.cn/liveedge/_definst_/education/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.hwadzan.tv/wp-content/uploads/2021/04/favicon.ico" tvg-name="华藏净宗弘化网悟道法师" group-title="China" country="China" language="chinese" codec="AAC\,H.264",华藏净宗弘化网悟道法师 - China
 https://js1.amtb.cn/liveedge/_definst_/wdmaster/chunklist.m3u8
@@ -1481,7 +1491,7 @@ http://lhttp.qingting.fm/live/1961/64k.mp3
 https://lhttp-hw.qtfm.cn/live/1961/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2025/0604/20250604044418.jpeg" tvg-name="合肥文旅广播" group-title="entertainment" country="China" language="chinese" codec="AAC",合肥文旅广播 - China
 https://rscdn.ajmide.com/r_175/nglive_175.m3u8
-#EXTINF:-1 tvg-logo="http://q2.itc.cn/images01/20240928/1ac8251f866b413c94bee85f7ac8678b.jpeg" tvg-name="合肥文旅广播（HLS）" group-title="culture" country="China" language="chinese" codec="UNKNOWN",合肥文旅广播（HLS） - China
+#EXTINF:-1 tvg-logo="http://q2.itc.cn/images01/20240928/1ac8251f866b413c94bee85f7ac8678b.jpeg" tvg-name="合肥文旅广播（HLS）" group-title="culture" country="China" language="chinese" codec="AAC",合肥文旅广播（HLS） - China
 https://ls-hw.qtfm.cn/live/1961.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2022/0718/20220718054728.png" tvg-name="合肥文艺广播" group-title="hits" country="China" language="chinese" codec="MP3",合肥文艺广播 - China
 https://lhttp-hw.qtfm.cn/live/1975/64k.mp3
@@ -1675,7 +1685,7 @@ https://ls-hw.qtfm.cn/live/1136.m3u8
 http://lhttp.qingting.fm/live/1154/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1610074180745_jNazsOAR9.jpeg" tvg-name="嘉兴综合广播 FN104.1" group-title="China" country="China" language="chinese" codec="MP3",嘉兴综合广播 FN104.1 - China
 https://lhttp-hw.qtfm.cn/live/1154/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1610074180745_jNazsOAR9.jpeg" tvg-name="嘉兴综合广播 FN104.1（HLS）" group-title="China" country="China" language="chinese" codec="UNKNOWN",嘉兴综合广播 FN104.1（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1610074180745_jNazsOAR9.jpeg" tvg-name="嘉兴综合广播 FN104.1（HLS）" group-title="China" country="China" language="chinese" codec="AAC",嘉兴综合广播 FN104.1（HLS） - China
 https://ls-hw.qtfm.cn/live/1154.m3u8
 #EXTINF:-1 tvg-name="嘉兴音乐广播" group-title="China" country="China" language="chinese" codec="MP3",嘉兴音乐广播 - China
 http://lhttp.qingting.fm/live/1136/64k.mp3
@@ -1793,8 +1803,6 @@ https://ls-hw.qtfm.cn/live/20500061/64k.m3u8?format=aac
 https://ls-hw.qtfm.cn/live/20500061/64k.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1710402409441_42CQhUu-C.png" tvg-name="大庆综合广播" group-title="information" country="China" language="chinese" codec="MP3",大庆综合广播 - China
 https://lhttp.qtfm.cn/live/20500060/64k.mp3
-#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1710402409441_42CQhUu-C.png" tvg-name="大庆综合广播" group-title="information" country="China" language="chinese" codec="MP3",大庆综合广播 - China
-https://lhttp.qtfm.cn/live/20500060/64k.mp3
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1710402409441_42CQhUu-C.png" tvg-name="大庆综合广播（HLS）" group-title="information" country="China" language="chinese" codec="AAC",大庆综合广播（HLS） - China
 https://ls-hw.qtfm.cn/live/20500060/64k.m3u8?format=aac
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1710402409441_42CQhUu-C.png" tvg-name="大庆综合广播（HLS）" group-title="information" country="China" language="chinese" codec="AAC\,H.264",大庆综合广播（HLS） - China
@@ -1869,7 +1877,7 @@ https://lhttp-hw.qtfm.cn/live/5022134/64k.mp3
 http://lhttp.qingting.fm/live/20212227/64k.mp3
 #EXTINF:-1 tvg-name="天籁之音 - Hi-Fi Radio" group-title="instrumental" country="China" language="chinese" codec="MP3",天籁之音 - Hi-Fi Radio - China
 http://play-radio-stream3.hndt.com/now/JxkyN5mR/chunklist.m3u8
-#EXTINF:-1 tvg-name="天籁之音 - 国风" group-title="classical" country="China" language="chinese" codec="MP3",天籁之音 - 国风 - China
+#EXTINF:-1 tvg-name="天籁之音 - 国风" group-title="classical" country="China" language="chinese" codec="UNKNOWN",天籁之音 - 国风 - China
 http://play-radio-stream3.hndt.com/now/UzPxbRaT/chunklist.m3u8
 #EXTINF:-1 tvg-name="天籁之音 - 经典正流行" group-title="oldies" country="China" language="chinese" codec="MP3",天籁之音 - 经典正流行 - China
 http://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8
@@ -1955,6 +1963,8 @@ https://ls-hw.qtfm.cn/live/15318294/64k.m3u8?format=aac
 https://live.0593tv.cn/live/1x71vlpybkk5.m3u8
 #EXTINF:-1 tvg-logo="http://radio.nettvpro.xyz/uploads/allimg/26/1-26041F919220-L.jpg" tvg-name="宁德综合广播" group-title="full service" country="China" language="chinese" codec="AAC\,H.264",宁德综合广播 - China
 https://live.0593tv.cn/live/grhg5jjxnev6.m3u8
+#EXTINF:-1 tvg-name="宁晋人民广播电台 105.9 (Ningjin People's Radio\, Hebei)" group-title="China" country="China" language="chinese" codec="AAC",宁晋人民广播电台 105.9 (Ningjin People's Radio\, Hebei) - China
+http://live.xmcdn.com/live/2665/64.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2026/0422/20260422021039.jpeg" tvg-name="宁波交通广播" group-title="traffic information" country="China" language="chinese" codec="MP3",宁波交通广播 - China
 https://lhttp-hw.qtfm.cn/live/1140/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2026/0422/20260422021039.jpeg" tvg-name="宁波交通广播（HLS）" group-title="traffic information" country="China" language="chinese" codec="AAC",宁波交通广播（HLS） - China
@@ -1989,9 +1999,9 @@ https://lhttp-hw.qtfm.cn/live/5021862/64k.mp3
 http://lhttp.qingting.fm/live/5021861/64k.mp3
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0311/20200311053004.png" tvg-name="安徽交通广播" group-title="traffic" country="China" language="chinese" codec="MP3",安徽交通广播 - China
 https://lhttp.qtfm.cn/live/1949/64k.mp3
-#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0311/20200311053004.png" tvg-name="安徽交通广播" group-title="traffic" country="China" language="chinese" bitrate="227" codec="AAC",安徽交通广播 - China - 227kbps
+#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0311/20200311053004.png" tvg-name="安徽交通广播" group-title="traffic" country="China" language="chinese" bitrate="230" codec="AAC",安徽交通广播 - China - 230kbps
 https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0311/20200311053004.png" tvg-name="安徽交通广播" group-title="China" country="China" language="chinese" bitrate="225" codec="AAC",安徽交通广播 - China - 225kbps
+#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0311/20200311053004.png" tvg-name="安徽交通广播" group-title="China" country="China" language="chinese" bitrate="227" codec="AAC",安徽交通广播 - China - 227kbps
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0311/20200311053004.png" tvg-name="安徽交通广播 高清" group-title="traffic information" country="China" language="chinese" codec="AAC",安徽交通广播 高清 - China
 http://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174830326162340&wsIPSercert=cd39a342afce39d82188ebae3a31d1b8
@@ -2067,7 +2077,7 @@ https://lhttp.qtfm.cn/live/5022135/64k.mp3
 https://ls-hw.qtfm.cn/live/5022135/64k.m3u8
 #EXTINF:-1 tvg-logo="https://so1.360tres.com/t01134500b86ba400ab.jpg" tvg-name="安溪FM946茶频率（HLS）" group-title="oldies" country="China" language="chinese" codec="AAC",安溪FM946茶频率（HLS） - China
 https://ls-hw.qtfm.cn/live/5022135/64k.m3u8?format=aac
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2020/1118/20201118103623.png" tvg-name="安阳交通广播（HLS）" group-title="traffic radio broadcast" country="China" language="chinese" codec="UNKNOWN",安阳交通广播（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2020/1118/20201118103623.png" tvg-name="安阳交通广播（HLS）" group-title="traffic radio broadcast" country="China" language="chinese" codec="AAC",安阳交通广播（HLS） - China
 https://ls-hw.qtfm.cn/live/2138.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0901/20200901080321.jpeg" tvg-name="安阳县Top Radio 88.1" group-title="entertainment" country="China" language="chinese" codec="MP3",安阳县Top Radio 88.1 - China
 https://lhttp-hw.qtfm.cn/live/20209339/64k.mp3
@@ -2089,7 +2099,7 @@ http://lhttp.qingting.fm/live/20211680/64k.mp3
 https://lhttp.qingting.fm/live/5022725/64k.mp3
 #EXTINF:-1 tvg-logo="http://www.tdcm.cn/__panyun/__platform/3/favicon.png" tvg-name="宜兴交通广播" group-title="traffic" country="China" language="chinese" codec="MP3",宜兴交通广播 - China
 http://lhttp.qingting.fm/live/3982/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2018/0308/20180308105236.jpeg!200" tvg-name="宜昌交通广播" group-title="traffic information" country="China" language="chinese" codec="UNKNOWN",宜昌交通广播 - China
+#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2018/0308/20180308105236.jpeg!200" tvg-name="宜昌交通广播" group-title="traffic information" country="China" language="chinese" codec="AAC",宜昌交通广播 - China
 https://liveplay.ycrmt.cn/fm/jtt.m3u8
 #EXTINF:-1 tvg-name="宜昌交通广播" group-title="traffic" country="China" language="chinese" codec="MP3",宜昌交通广播 - China
 https://lhttp.qingting.fm/live/20563/64k.mp3
@@ -2119,7 +2129,7 @@ https://lhttp-hw.qtfm.cn/live/15318128/64k.mp3
 https://lhttp-hw.qtfm.cn/live/15318125/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2021/1020/20211020103242.jpeg" tvg-name="宣城交通文艺广播" group-title="entertainment" country="China" language="chinese" codec="MP3",宣城交通文艺广播 - China
 https://lhttp-hw.qtfm.cn/live/5023/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2021/1020/20211020103242.jpeg" tvg-name="宣城交通文艺广播（HLS）" group-title="entertainment" country="China" language="chinese" codec="UNKNOWN",宣城交通文艺广播（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2021/1020/20211020103242.jpeg" tvg-name="宣城交通文艺广播（HLS）" group-title="entertainment" country="China" language="chinese" codec="AAC",宣城交通文艺广播（HLS） - China
 https://ls-hw.qtfm.cn/live/5023.m3u8
 #EXTINF:-1 tvg-logo="https://img-ossimg-qn.ajmide.com/program/1Kmop8.png@350w_1l" tvg-name="宿州交通广播" group-title="traffic radio broadcast" country="China" language="chinese" codec="AAC",宿州交通广播 - China
 https://rscdn.ajmide.com/r_2525/nglive_2525.m3u8
@@ -2133,7 +2143,7 @@ https://lhttp.qingting.fm/live/5005/64k.mp3
 https://ls-hw.qtfm.cn/live/5005.m3u8
 #EXTINF:-1 tvg-name="宿迁交通广播" group-title="China" country="China" language="chinese" codec="MP3",宿迁交通广播 - China
 https://lhttp.qingting.fm/live/5004/64k.mp3
-#EXTINF:-1 tvg-name="宿迁交通广播（HLS）" group-title="China" country="China" language="chinese" codec="UNKNOWN",宿迁交通广播（HLS） - China
+#EXTINF:-1 tvg-name="宿迁交通广播（HLS）" group-title="China" country="China" language="chinese" codec="AAC",宿迁交通广播（HLS） - China
 https://ls-hw.qtfm.cn/live/5004.m3u8
 #EXTINF:-1 tvg-name="宿迁新农村广播" group-title="pop" country="China" language="chinese" codec="MP3",宿迁新农村广播 - China
 https://lhttp.qingting.fm/live/21265/64k.mp3
@@ -2153,7 +2163,7 @@ https://ls-hw.qtfm.cn/live/20500211/64k.m3u8
 https://lhttp-hw.qtfm.cn/live/15318332/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/sso/48/1758784890208_OHBd7firT.png" tvg-name="尤溪综合广播" group-title="entertainment" country="China" language="chinese" codec="MP3",尤溪综合广播 - China
 https://lhttp-hw.qtfm.cn/live/5022498/64k.mp3
-#EXTINF:-1 tvg-logo="http://v.iqilu.com/favicon.ico" tvg-name="山东交通广播" group-title="traffic" country="China" language="chinese" bitrate="157" codec="AAC",山东交通广播 - China - 157kbps
+#EXTINF:-1 tvg-logo="http://v.iqilu.com/favicon.ico" tvg-name="山东交通广播" group-title="traffic" country="China" language="chinese" bitrate="161" codec="AAC",山东交通广播 - China - 161kbps
 http://audiolive302.iqilu.com/sdradioJiaotong/sdradio05/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://www.iqilu.com/favicon.ico" tvg-name="山东卫视伴音" group-title="China" country="China" language="chinese" codec="AAC",山东卫视伴音 - China
 https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
@@ -2177,7 +2187,7 @@ https://lhttp.qtfm.cn/live/20234/64k.mp3
 https://ls-hw.qtfm.cn/live/20234/64k.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2015/1104/20151104112112387.jpg!200" tvg-name="山东综合广播（HLS）" group-title="full service" country="China" language="chinese" codec="AAC",山东综合广播（HLS） - China
 https://ls-hw.qtfm.cn/live/20234/64k.m3u8?format=aac
-#EXTINF:-1 tvg-logo="http://v.iqilu.com/favicon.ico" tvg-name="山东音乐广播" group-title="China" country="China" language="chinese" bitrate="162" codec="AAC",山东音乐广播 - China - 162kbps
+#EXTINF:-1 tvg-logo="http://v.iqilu.com/favicon.ico" tvg-name="山东音乐广播" group-title="China" country="China" language="chinese" bitrate="161" codec="AAC",山东音乐广播 - China - 161kbps
 http://audiolive302.iqilu.com/sdradioYinyue/sdradio07/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1725527980478_BKXMPW2oW.png" tvg-name="山亭声动970" group-title="entertainment" country="China" language="chinese" codec="MP3",山亭声动970 - China
 https://lhttp-hw.qtfm.cn/live/20500047/64k.mp3
@@ -2349,7 +2359,7 @@ https://lhttp.qtfm.cn/live/471/64k.mp3
 https://ls-hw.qtfm.cn/live/471/64k.m3u8?format=aac
 #EXTINF:-1 tvg-logo="https://img.gdtv.cn/image/202201/0.4995974945324668277b68d27b6fdba30OSS1641366683.png" tvg-name="广东文体广播（HLS）" group-title="culture" country="China" language="cantonese\,chinese" codec="AAC\,H.264",广东文体广播（HLS） - China
 https://ls-hw.qtfm.cn/live/471/64k.m3u8
-#EXTINF:-1 tvg-name="广东新闻台" group-title="China" country="China" bitrate="229" codec="AAC",广东新闻台 - China - 229kbps
+#EXTINF:-1 tvg-name="广东新闻台" group-title="China" country="China" bitrate="231" codec="AAC",广东新闻台 - China - 231kbps
 https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img.gdtv.cn/image/202109/0.03748908070393519628f4c932fb282e942OSS1630576729.png" tvg-name="广东新闻广播" group-title="China" country="China" language="american english\,cantonese\,chinese" codec="MP3",广东新闻广播 - China
 https://lhttp.qtfm.cn/live/1254/64k.mp3
@@ -2569,6 +2579,8 @@ https://lhttp.qingting.fm/live/5022548/64k.mp3
 https://lhttp.qingting.fm/live/5021849/64k.mp3
 #EXTINF:-1 tvg-name="德宏综合广播（民族语）" group-title="public radio" country="China" language="kachin\,zaiwa" codec="MP3",德宏综合广播（民族语） - China
 https://lhttp.qingting.fm/live/5021850/64k.mp3
+#EXTINF:-1 tvg-name="德州文艺广播 92.9 (Dezhou Arts Radio)" group-title="arts" country="China" language="chinese" codec="AAC",德州文艺广播 92.9 (Dezhou Arts Radio) - China
+http://live.xmcdn.com/live/2555/64.m3u8
 #EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/b5/e5/a8b5e5d9-d78c-b3a0-96f3-7b316c28a452/AppIcon-0-0-1x_U007emarketing-0-2-0-85-220.png/400x400ia-75.webp" tvg-name="德惠广播" group-title="full service" country="China" language="chinese" codec="AAC",德惠广播 - China
 http://stream11.jlntv.cn/aac_dehuigb/sd/live.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2015/0814/20150814154132400.jpg" tvg-name="德阳经济生活广播" group-title="entertainment" country="China" language="chinese" codec="MP3",德阳经济生活广播 - China
@@ -2885,7 +2897,7 @@ http://lhttp.qingting.fm/live/5022527/64k.mp3
 http://lhttp.qingting.fm/live/20212429/64k.mp3
 #EXTINF:-1 tvg-name="普洱综合广播" group-title="news" country="China" language="chinese" codec="MP3",普洱综合广播 - China
 http://lhttp.qingting.fm/live/1938/64k.mp3
-#EXTINF:-1 tvg-logo="http://ptnews.zjol.com.cn/images/favicon.ico" tvg-name="普陀广播" group-title="information" country="China" language="chinese" codec="UNKNOWN",普陀广播 - China
+#EXTINF:-1 tvg-logo="http://ptnews.zjol.com.cn/images/favicon.ico" tvg-name="普陀广播" group-title="information" country="China" language="chinese" codec="AAC",普陀广播 - China
 http://l.cztvcloud.com/channels/lantian/SXputuoaud/128k.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1692672571799_7CBcpzyo0.png" tvg-name="景县综合广播" group-title="full service" country="China" language="chinese" codec="MP3",景县综合广播 - China
 https://lhttp.qtfm.cn/live/20500192/64k.mp3
@@ -3081,7 +3093,7 @@ https://hplayer1.juyun.tv/camera/115987102.m3u8
 http://lhttp.qingting.fm/live/15318317/64k.mp3
 #EXTINF:-1 tvg-name="武义广播FM87.7" group-title="news" country="China" language="chinese" codec="AAC",武义广播FM87.7 - China
 http://l.cztvcloud.com/channels/lantian/SXwuyiaud/128k.m3u8
-#EXTINF:-1 tvg-logo="https://vod.kankanlive.com/userUpload/1648714039185931/1669991571342993/picture/488f114a-56ba-4c84-be94-2404ee4c46cb.png?x-oss-process=image/resize,w_1280" tvg-name="武威新闻综合广播 FM89.9" group-title="full service" country="China" language="chinese" bitrate="2560" codec="UNKNOWN",武威新闻综合广播 FM89.9 - China - 2560kbps
+#EXTINF:-1 tvg-logo="https://vod.kankanlive.com/userUpload/1648714039185931/1669991571342993/picture/488f114a-56ba-4c84-be94-2404ee4c46cb.png?x-oss-process=image/resize,w_1280" tvg-name="武威新闻综合广播 FM89.9" group-title="full service" country="China" language="chinese" bitrate="2560" codec="AAC",武威新闻综合广播 FM89.9 - China - 2560kbps
 https://play.kankanlive.com/live/1664439917433940.m3u8
 #EXTINF:-1 tvg-name="武安人民广播电台" group-title="China" country="China" language="chinese" codec="MP3",武安人民广播电台 - China
 http://lhttp.qingting.fm/live/5022474/64k.mp3
@@ -3109,7 +3121,7 @@ http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
 http://stream9.jlntv.cn/yongjigb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2022/0303/20220303105426.jpeg" tvg-name="永吉县魅力FM1008" group-title="China" country="China" language="chinese" codec="MP3",永吉县魅力FM1008 - China
 https://lhttp.qtfm.cn/live/5021975/64k.mp3
-#EXTINF:-1 tvg-name="永嘉综合广播" group-title="China" country="China" language="chinese" codec="UNKNOWN",永嘉综合广播 - China
+#EXTINF:-1 tvg-name="永嘉综合广播" group-title="China" country="China" language="chinese" codec="AAC",永嘉综合广播 - China
 http://l.cztvcloud.com/channels/lantian/SXyongjiaaud/128k.m3u8
 #EXTINF:-1 tvg-logo="https://upload-qn.ajmide.com/image/2023/05/09/a9defeb22652b41d9d8cf84bb16241fe.jpg@350w_1l" tvg-name="永宁电台 银川经典音乐广播" group-title="oldies" country="China" language="chinese" codec="AAC",永宁电台 银川经典音乐广播 - China
 https://rscdn.ajmide.com/r_2023/nglive_2023.m3u8
@@ -3149,13 +3161,13 @@ https://lhttp-hw.qtfm.cn/live/20673/64k.mp3
 https://live.ximalaya.com/radio-first-page-app/live/2519/64.m3u8
 #EXTINF:-1 tvg-name="江源综合广播" group-title="news" country="China" language="chinese" bitrate="76" codec="AAC",江源综合广播 - China - 76kbps
 http://stream9.jlntv.cn/jiangyuangb/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1631519000891__6ukgTMjU.jpeg" tvg-name="江苏交通广播网" group-title="information" country="China" language="chinese" codec="UNKNOWN",江苏交通广播网 - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1631519000891__6ukgTMjU.jpeg" tvg-name="江苏交通广播网" group-title="information" country="China" language="chinese" codec="AAC",江苏交通广播网 - China
 http://lzlive.vojs.cn/4TaHTeL/92/live.m3u8?
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1631521451361_iEP4i0OjW.jpeg" tvg-name="江苏健康广播" group-title="health" country="China" language="chinese" codec="UNKNOWN",江苏健康广播 - China
 http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8?
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2016/1214/20161214124757.jpeg" tvg-name="江苏故事广播" group-title="storytelling" country="China" language="chinese" codec="AAC",江苏故事广播 - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2016/1214/20161214124757.jpeg" tvg-name="江苏故事广播" group-title="storytelling" country="China" language="chinese" codec="UNKNOWN",江苏故事广播 - China
 http://lzlive.vojs.cn/rWjyus9/92/live.m3u8?
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1631521144242_HWTDZPFeW.jpeg" tvg-name="江苏文艺广播" group-title="culture" country="China" language="chinese" codec="UNKNOWN",江苏文艺广播 - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/sso/198/1631521144242_HWTDZPFeW.jpeg" tvg-name="江苏文艺广播" group-title="culture" country="China" language="chinese" codec="AAC",江苏文艺广播 - China
 http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8?
 #EXTINF:-1 tvg-logo="http://www.vojs.cn/favicon.ico" tvg-name="江苏新闻广播" group-title="news" country="China" language="chinese" codec="AAC",江苏新闻广播 - China
 http://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8?
@@ -3169,11 +3181,11 @@ https://lhttp.qtfm.cn/live/4938/64k.mp3
 https://ls-hw.qtfm.cn/live/4938/64k.m3u8?format=aac
 #EXTINF:-1 tvg-logo="https://www.vojs.cn/favicon.ico" tvg-name="江苏经典流行音乐广播（HLS）" group-title="chinese pop" country="China" language="chinese" codec="AAC\,H.264",江苏经典流行音乐广播（HLS） - China
 https://ls-hw.qtfm.cn/live/4938/64k.m3u8
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2015/1119/20151119171655413.jpg" tvg-name="江苏财经广播" group-title="economics" country="China" language="chinese" codec="AAC",江苏财经广播 - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2015/1119/20151119171655413.jpg" tvg-name="江苏财经广播" group-title="economics" country="China" language="chinese" codec="UNKNOWN",江苏财经广播 - China
 http://lzlive.vojs.cn/caijing/92/live.m3u8?
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2019/0305/20190305093341.jpeg" tvg-name="江苏金陵之声" group-title="entertainment" country="China" language="chinese" codec="AAC",江苏金陵之声 - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2019/0305/20190305093341.jpeg" tvg-name="江苏金陵之声" group-title="entertainment" country="China" language="chinese" codec="UNKNOWN",江苏金陵之声 - China
 http://lzlive.vojs.cn/Hd2hIgM/92/live.m3u8?
-#EXTINF:-1 tvg-name="江苏音乐广播" group-title="pop" country="China" language="chinese" codec="UNKNOWN",江苏音乐广播 - China
+#EXTINF:-1 tvg-name="江苏音乐广播" group-title="pop" country="China" language="chinese" codec="AAC",江苏音乐广播 - China
 http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8?
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2022/0712/20220712044858.jpeg" tvg-name="江西信息交通广播" group-title="China" country="China" language="chinese" codec="AAC",江西信息交通广播 - China
 http://live.ximalaya.com/radio-first-page-app/live/609/64.m3u8
@@ -3243,7 +3255,7 @@ https://lhttp-hw.qtfm.cn/live/5061/64k.mp3
 https://ls-hw.qtfm.cn/live/5061.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2011/0902/20110902063048724.jpg!200" tvg-name="江门综合广播" group-title="full service" country="China" language="cantonese" codec="MP3",江门综合广播 - China
 https://lhttp-hw.qtfm.cn/live/1282/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2011/0902/20110902063048724.jpg!200" tvg-name="江门综合广播（HLS）" group-title="full service" country="China" language="cantonese" codec="UNKNOWN",江门综合广播（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2011/0902/20110902063048724.jpg!200" tvg-name="江门综合广播（HLS）" group-title="full service" country="China" language="cantonese" codec="AAC",江门综合广播（HLS） - China
 https://ls-hw.qtfm.cn/live/1282.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/48/1704348992639_gbNMIhY2y.jpeg" tvg-name="江陵广播电视台 综合广播" group-title="full service" country="China" language="chinese" codec="MP3",江陵广播电视台 综合广播 - China
 https://lhttp-hw.qtfm.cn/live/20500203/64k.mp3
@@ -3313,7 +3325,7 @@ https://stream.hndt.com/live/nongcun/playlist.m3u8
 https://piccpndali.v.myalicdn.com/audio/henan_2.m3u8
 #EXTINF:-1 tvg-name="河南卷卷猫电台" group-title="children" country="China" language="chinese" codec="MP3",河南卷卷猫电台 - China
 http://lhttp.qingting.fm/live/20500038/64k.mp3
-#EXTINF:-1 tvg-name="河南卷卷猫电台（2）" group-title="children" country="China" language="chinese" bitrate="127" codec="MP3",河南卷卷猫电台（2） - China - 127kbps
+#EXTINF:-1 tvg-name="河南卷卷猫电台（2）" group-title="children" country="China" language="chinese" bitrate="320" codec="MP3",河南卷卷猫电台（2） - China - 320kbps
 http://stream3.hndt.com/now/PHucVOu2/playlist.m3u8
 #EXTINF:-1 tvg-name="河南天籁之音" group-title="China" country="China" language="chinese" bitrate="64" codec="AAC",河南天籁之音 - China - 64kbps
 http://stream.hndt.com/live/gudian/playlist.m3u8
@@ -3351,7 +3363,7 @@ http://stream.hndt.com/live/1061/playlist.m3u8
 http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://cmsres.dianzhenkeji.com/files/images/2017/12/14/1513241941253315.png" tvg-name="河南网络经典FM" group-title="oldies" country="China" language="chinese" bitrate="128" codec="MP3",河南网络经典FM - China - 128kbps
 http://stream3.hndt.com/now/C5NvUpwy/playlist.m3u8
-#EXTINF:-1 tvg-name="河南警广之声" group-title="lifestyle" country="China" language="chinese" bitrate="286" codec="MP3",河南警广之声 - China - 286kbps
+#EXTINF:-1 tvg-name="河南警广之声" group-title="lifestyle" country="China" language="chinese" bitrate="128" codec="MP3",河南警广之声 - China - 128kbps
 http://stream3.hndt.com/now/prIgXGFo/playlist.m3u8
 #EXTINF:-1 tvg-name="河南音乐广播" group-title="pop" country="China" language="chinese" bitrate="64" codec="AAC",河南音乐广播 - China - 64kbps
 https://stream.hndt.com/live/yinyue/playlist.m3u8
@@ -3391,13 +3403,13 @@ http://lhttp.qingting.fm/live/1225/64k.mp3
 http://lhttp.qingting.fm/live/1226/64k.mp3
 #EXTINF:-1 tvg-name="洞头广播" group-title="news" country="China" language="chinese" codec="AAC",洞头广播 - China
 http://l.cztvcloud.com/channels/lantian/SXdongtouaud/128k.m3u8
-#EXTINF:-1 tvg-logo="https://pic.xfdown.com/uploads/2019-4/20194151041336252.png" tvg-name="津南之声" group-title="full service" country="China" language="chinese" bitrate="184" codec="AAC",津南之声 - China - 184kbps
+#EXTINF:-1 tvg-logo="https://pic.xfdown.com/uploads/2019-4/20194151041336252.png" tvg-name="津南之声" group-title="full service" country="China" language="chinese" bitrate="183" codec="AAC",津南之声 - China - 183kbps
 http://play.jinnantv.top/live/JNTV2.m3u8
 #EXTINF:-1 tvg-logo="https://upload-qn.ajmide.com/image/2023/08/18/83f4a49493c622feae5f3b1d9e21af8e.png@350w_1l" tvg-name="流水潺潺" group-title="nature" country="China" language="chinese" codec="AAC",流水潺潺 - China
 https://rscdn.ajmide.com/r_3141/nglive_3141.m3u8
 #EXTINF:-1 tvg-name="测试16" group-title="China" country="China" language="chinese" bitrate="828" codec="AAC\,H.264",测试16 - China - 828kbps
 https://js1.amtb.cn/liveedge/_definst_/smil:livetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="测试22" group-title="China" country="China" language="english" bitrate="1645" codec="AAC",测试22 - China - 1645kbps
+#EXTINF:-1 tvg-name="测试22" group-title="China" country="China" language="english" bitrate="1879" codec="AAC",测试22 - China - 1879kbps
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 tvg-name="测试23" group-title="China" country="China" language="chinese" bitrate="16" codec="MP3",测试23 - China - 16kbps
 http://d.liveatc.net/rcss2
@@ -3521,7 +3533,7 @@ http://lhttp.qingting.fm/live/4878/64k.mp3
 http://lhttp.qingting.fm/live/5022079/64k.mp3?
 #EXTINF:-1 tvg-logo="https://zos.hkbtv.cn/hgw-static/harmonyos/ba0b7a31-f4fd-4e2e-a117-d99ccbd820f8.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260606T071832Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Credential=7NNOZ3KF7E624SU2WF7E%2F20260606%2F%2Fs3%2Faws4_request&X-Amz-Signature=8f42a49d841d54bed5853d684398c0548f3769fe3027d04349aa0be8df2b7593" tvg-name="海口旅游交通广播" group-title="traffic information" country="China" language="chinese" codec="AAC\,H.264",海口旅游交通广播 - China
 https://live2.hkbtv.cn/live/fm954.m3u8
-#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/sso/48/1750988323778_kYAImyfh7.png!200" tvg-name="海口生活广播 FM104.4" group-title="information" country="China" language="chinese" codec="AAC\,H.264",海口生活广播 FM104.4 - China
+#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/sso/48/1750988323778_kYAImyfh7.png!200" tvg-name="海口生活广播 FM104.4" group-title="information" country="China" language="chinese" codec="UNKNOWN",海口生活广播 FM104.4 - China
 https://live2.hkbtv.cn/live/fm1044.m3u8
 #EXTINF:-1 tvg-name="海口综合广播" group-title="China" country="China" language="chinese" codec="MP3",海口综合广播 - China
 https://lhttp.qtfm.cn/live/5022015/64k.mp3
@@ -3687,7 +3699,7 @@ https://ls-hw.qtfm.cn/live/1296/64k.m3u8
 https://lhttp.qtfm.cn/live/1295/64k.mp3
 #EXTINF:-1 tvg-name="湖北经济广播（HLS）" group-title="economics" country="China" language="chinese" codec="AAC\,H.264",湖北经济广播（HLS） - China
 https://ls-hw.qtfm.cn/live/1295/64k.m3u8
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2016/0415/20160415120156858.png" tvg-name="湖南交通广播" group-title="China" country="China" language="chinese" codec="AAC",湖南交通广播 - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2016/0415/20160415120156858.png" tvg-name="湖南交通广播" group-title="China" country="China" language="chinese" codec="UNKNOWN",湖南交通广播 - China
 http://a.live.hnradio.com/jtpd/radio120k_jtpd.m3u8?auth_key=1588751155-0-0-301d7e28868eff70a72edf5e4569b546
 #EXTINF:-1 tvg-logo="https://so1.360tres.com/t01e8b298f44aef58c2.jpg" tvg-name="湖南卫视伴音" group-title="entertainment" country="China" language="chinese" codec="AAC",湖南卫视伴音 - China
 http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174718229204467&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
@@ -3851,7 +3863,7 @@ https://lhttp.qtfm.cn/live/1683/64k.mp3
 https://lhttp.qingting.fm/live/20805/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2018/0912/20180912062044.jpeg" tvg-name="焦作新闻综合广播" group-title="news" country="China" language="chinese" codec="MP3",焦作新闻综合广播 - China
 https://lhttp-hw.qtfm.cn/live/5022557/64k.mp3
-#EXTINF:-1 tvg-name="爱上海 LIVE 24" group-title="China" country="China" language="chinese" codec="UNKNOWN",爱上海 LIVE 24 - China
+#EXTINF:-1 tvg-name="爱上海 LIVE 24" group-title="China" country="China" language="chinese" codec="AAC\,H.264",爱上海 LIVE 24 - China
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-logo="https://pic.pngsucai.com/00/84/02/02845c3850e9e036.webp" tvg-name="爵士乐" group-title="jazz" country="China" language="chinese" bitrate="64" codec="MP3",爵士乐 - China - 64kbps
 https://ec3.yesstreaming.net:3455/stream
@@ -4159,7 +4171,7 @@ http://lhttp.qingting.fm/live/5053/64k.mp3
 http://lhttp.qingting.fm/live/5054/64k.mp3
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/sso/48/1689237317741_ssnuc4EFB.png!200" tvg-name="绍兴综合广播" group-title="full service" country="China" language="chinese" codec="MP3",绍兴综合广播 - China
 http://lhttp.qingting.fm/live/5052/64k.mp3
-#EXTINF:-1 tvg-logo="http://v.iqilu.com/favicon.ico" tvg-name="经典105·山东经典音乐广播" group-title="golden music" country="China" language="chinese" bitrate="173" codec="AAC",经典105·山东经典音乐广播 - China - 173kbps
+#EXTINF:-1 tvg-logo="http://v.iqilu.com/favicon.ico" tvg-name="经典105·山东经典音乐广播" group-title="golden music" country="China" language="chinese" bitrate="160" codec="AAC",经典105·山东经典音乐广播 - China - 160kbps
 http://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
 #EXTINF:-1 tvg-name="经济之声" group-title="China" country="China" codec="AAC",经济之声 - China
 https://ngcdn002.cnr.cn/live/jjzs/index.m3u8
@@ -4233,7 +4245,7 @@ https://ls-hw.qtfm.cn/live/20207784/64k.m3u8?format=aac
 http://stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2018/0710/20180710115339.jpeg" tvg-name="芜湖交通经济广播" group-title="entertainment" country="China" language="chinese" codec="MP3",芜湖交通经济广播 - China
 https://lhttp-hw.qtfm.cn/live/5027/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2018/0710/20180710115339.jpeg" tvg-name="芜湖交通经济广播（HLS）" group-title="entertainment" country="China" language="chinese" codec="UNKNOWN",芜湖交通经济广播（HLS） - China
+#EXTINF:-1 tvg-logo="http://pic.qingting.fm/2018/0710/20180710115339.jpeg" tvg-name="芜湖交通经济广播（HLS）" group-title="entertainment" country="China" language="chinese" codec="AAC",芜湖交通经济广播（HLS） - China
 https://ls-hw.qtfm.cn/live/5027.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2017/0630/20170630125013.jpeg!200" tvg-name="芜湖综合广播" group-title="full service" country="China" language="chinese" codec="MP3",芜湖综合广播 - China
 https://lhttp-hw.qtfm.cn/live/5029/64k.mp3
@@ -4291,6 +4303,8 @@ https://lhttp-hw.qtfm.cn/live/20211577/64k.mp3
 https://rscdn.ajmide.com/r_3147/nglive_3147.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qingting.fm/2019/0329/20190329020341.jpeg" tvg-name="莫旗融媒FM103.5莫力达瓦综合广播" group-title="information" country="China" language="chinese" codec="AAC",莫旗融媒FM103.5莫力达瓦综合广播 - China
 https://live.ximalaya.com/radio-first-page-app/live/2899/64.m3u8?transcode=ts
+#EXTINF:-1 tvg-name="莱西之声 100.7 (Voice of Laixi)" group-title="news" country="China" language="chinese" codec="AAC",莱西之声 100.7 (Voice of Laixi) - China
+http://live.xmcdn.com/live/2705/64.m3u8
 #EXTINF:-1 tvg-name="获嘉人民广播电台" group-title="lifestyle" country="China" language="chinese" codec="MP3",获嘉人民广播电台 - China
 http://lhttp.qingting.fm/live/5021919/64k.mp3
 #EXTINF:-1 tvg-logo="https://www.hezegd.com/favicon.ico" tvg-name="菏泽新闻广播" group-title="full service" country="China" language="chinese" codec="AAC",菏泽新闻广播 - China
@@ -4387,7 +4401,7 @@ https://rscdn.ajmide.com/r_1375/nglive_1375.m3u8
 http://lhttp.qingting.fm/live/20444/64k.mp3
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2023/0725/20230725094351.jpeg" tvg-name="衢州综合广播 FM105.3" group-title="full service" country="China" language="chinese" codec="AAC",衢州综合广播 FM105.3 - China
 https://rscdn.ajmide.com/r_1374/nglive_1374.m3u8
-#EXTINF:-1 tvg-name="衢江广播" group-title="news" country="China" language="chinese" codec="UNKNOWN",衢江广播 - China
+#EXTINF:-1 tvg-name="衢江广播" group-title="news" country="China" language="chinese" codec="AAC",衢江广播 - China
 http://l.cztvcloud.com/channels/lantian/SXqujiangaud/128k.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/sso/198/1627896201476_n7riSB6sY.png" tvg-name="襄州综合广播 都市965汽车音乐广播" group-title="pop" country="China" language="chinese" codec="MP3",襄州综合广播 都市965汽车音乐广播 - China
 https://lhttp-hw.qtfm.cn/live/20500108/64k.mp3
@@ -4599,7 +4613,7 @@ https://ls-hw.qtfm.cn/live/5022030/64k.m3u8?format=aac
 https://lhttp.qtfm.cn/live/5022447/64k.mp3
 #EXTINF:-1 tvg-name="辽阳综合广播（HLS）" group-title="news" country="China" language="chinese" codec="AAC\,H.264",辽阳综合广播（HLS） - China
 https://ls-hw.qtfm.cn/live/5022447/64k.m3u8
-#EXTINF:-1 tvg-name="辽阳综合广播（HLS）" group-title="news" country="China" language="chinese" codec="AAC",辽阳综合广播（HLS） - China
+#EXTINF:-1 tvg-name="辽阳综合广播（HLS）" group-title="news" country="China" language="chinese" codec="UNKNOWN",辽阳综合广播（HLS） - China
 https://ls-hw.qtfm.cn/live/5022447/64k.m3u8?format=aac
 #EXTINF:-1 tvg-logo="http://pic.qingting.fm/2022/0129/20220129042627.jpeg" tvg-name="达州综合广播" group-title="news" country="China" language="chinese" codec="MP3",达州综合广播 - China
 https://lhttp.qtfm.cn/live/5022394/64k.mp3
@@ -4865,7 +4879,7 @@ https://lhttp-hw.qtfm.cn/live/3985/64k.mp3
 https://ls-hw.qtfm.cn/live/3985.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2013/channel_logo/4605.jpg!200" tvg-name="镇江文艺广播" group-title="China" country="China" language="chinese" codec="MP3",镇江文艺广播 - China
 https://lhttp-hw.qtfm.cn/live/4605/64k.mp3
-#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2013/channel_logo/4605.jpg!200" tvg-name="镇江文艺广播" group-title="entertainment" country="China" language="chinese" codec="AAC",镇江文艺广播 - China
+#EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2013/channel_logo/4605.jpg!200" tvg-name="镇江文艺广播" group-title="entertainment" country="China" language="chinese" codec="UNKNOWN",镇江文艺广播 - China
 https://zjtv-wshls.homecdn.com/live/64524.m3u8
 #EXTINF:-1 tvg-logo="http://pic.qtfm.cn/2013/channel_logo/4605.jpg!200" tvg-name="镇江文艺广播（HLS）" group-title="China" country="China" language="chinese" codec="AAC",镇江文艺广播（HLS） - China
 https://ls-hw.qtfm.cn/live/4605.m3u8
@@ -5063,7 +5077,7 @@ http://lhttp.qingting.fm/live/21027/64k.mp3
 http://lhttp.qingting.fm/live/20853/64k.mp3
 #EXTINF:-1 tvg-logo="https://bkimg.cdn.bcebos.com/pic/f703738da9773912b31bf54a52509118367adab444cc?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20/resize,m_lfit,limit_1,h_1080" tvg-name="雅安交通旅游广播" group-title="full service" country="China" language="chinese" codec="AAC",雅安交通旅游广播 - China
 https://play.yunxya.com/audiolive/whsh.m3u8
-#EXTINF:-1 tvg-logo="https://www.yaantv.com:17802/hd_f111/ccw/website/2024-06-30/417822323/3F3A31A575ED259AB5DBB9EB46098153.png" tvg-name="雅安广播电视台综合广播" group-title="China" country="China" language="chinese" codec="UNKNOWN",雅安广播电视台综合广播 - China
+#EXTINF:-1 tvg-name="雅安广播电视台综合广播" group-title="China" country="China" language="chinese" codec="AAC",雅安广播电视台综合广播 - China
 http://iovliveplay.radio.cn/fm/1600000003331h.m3u8
 #EXTINF:-1 tvg-logo="https://baike.baidu.com/favicon.ico" tvg-name="集安综合广播" group-title="news" country="China" language="chinese" bitrate="75" codec="AAC",集安综合广播 - China - 75kbps
 http://stream3.jlntv.cn/jagb/playlist.m3u8
@@ -5133,7 +5147,7 @@ https://lhttp-hw.qtfm.cn/live/20063/64k.mp3
 http://satellitepull.cnr.cn/live/wx32qhwxzhgb/playlist.m3u8?wsSession=1c983a4091d3a5f8a963629b-174700972161410&wsIPSercert=5bb043949891952939522be8c9bd5410
 #EXTINF:-1 tvg-logo="https://l.b2b168.com/2022/11/03/08/202211030850517326094.jpg" tvg-name="青海经济广播" group-title="economics" country="China" language="chinese" codec="MP3",青海经济广播 - China
 https://lhttp-hw.qtfm.cn/live/5008/64k.mp3
-#EXTINF:-1 tvg-logo="https://l.b2b168.com/2022/11/03/08/202211030850517326094.jpg" tvg-name="青海经济广播（HLS）" group-title="economics" country="China" language="chinese" codec="UNKNOWN",青海经济广播（HLS） - China
+#EXTINF:-1 tvg-logo="https://l.b2b168.com/2022/11/03/08/202211030850517326094.jpg" tvg-name="青海经济广播（HLS）" group-title="economics" country="China" language="chinese" codec="AAC",青海经济广播（HLS） - China
 https://ls-hw.qtfm.cn/live/5008.m3u8
 #EXTINF:-1 tvg-name="青海经济生活广播 FM90.3" group-title="economy" country="China" language="chinese" codec="MP3",青海经济生活广播 FM90.3 - China
 http://lhttp.qtfm.cn/live/5008/64k.mp3
@@ -5185,7 +5199,7 @@ https://lhttp.qtfm.cn/live/20212417/64k.mp3
 https://ls-hw.qtfm.cn/live/20212417/64k.m3u8?format=aac
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2020/0714/20200714043806.jpeg" tvg-name="高密广播电视台（HLS）" group-title="full service" country="China" language="chinese" codec="AAC\,H.264",高密广播电视台（HLS） - China
 https://ls-hw.qtfm.cn/live/20212417/64k.m3u8
-#EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2d/3a/cc/2d3acc93-0125-6505-5cc0-1570135f9a38/AppIcon-0-0-1x_U007emarketing-0-0-0-2-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" tvg-name="高平综合广播 FM88.5" group-title="full service" country="China" language="chinese" bitrate="100" codec="UNKNOWN",高平综合广播 FM88.5 - China - 100kbps
+#EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/2d/3a/cc/2d3acc93-0125-6505-5cc0-1570135f9a38/AppIcon-0-0-1x_U007emarketing-0-0-0-2-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" tvg-name="高平综合广播 FM88.5" group-title="full service" country="China" language="chinese" bitrate="100" codec="AAC",高平综合广播 FM88.5 - China - 100kbps
 https://live.gprmt.cn/aac_FM885/playlist.m3u8
 #EXTINF:-1 tvg-name="高阳人民广播电台" group-title="China" country="China" language="chinese" codec="MP3",高阳人民广播电台 - China
 http://lhttp.qingting.fm/live/5021555/64k.mp3
@@ -5289,7 +5303,7 @@ https://ls-hw.qtfm.cn/live/4969/64k.m3u8?format=aac
 https://ls-hw.qtfm.cn/live/4969/64k.m3u8
 #EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2018/0118/20180118040752.jpeg" tvg-name="黑龙江高校广播" group-title="youth" country="China" language="chinese" codec="MP3",黑龙江高校广播 - China
 https://lhttp-hw.qtfm.cn/live/4976/64k.mp3
-#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2018/0118/20180118040752.jpeg" tvg-name="黑龙江高校广播（HLS）" group-title="youth" country="China" language="chinese" codec="UNKNOWN",黑龙江高校广播（HLS） - China
+#EXTINF:-1 tvg-logo="https://pic.qtfm.cn/2018/0118/20180118040752.jpeg" tvg-name="黑龙江高校广播（HLS）" group-title="youth" country="China" language="chinese" codec="AAC",黑龙江高校广播（HLS） - China
 https://ls-hw.qtfm.cn/live/4976.m3u8
 #EXTINF:-1 tvg-name="黔东南交通广播" group-title="traffic" country="China" language="chinese" codec="MP3",黔东南交通广播 - China
 http://lhttp.qingting.fm/live/5022285/64k.mp3

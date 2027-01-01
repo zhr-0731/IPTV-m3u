@@ -153,7 +153,7 @@ https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1740815149872
 https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1705137844878
 #EXTINF:-1 tvg-name="242Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",242Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://eu1.reliastream.com:8021/stream
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6IFarzr1RCwno1ItvudFXto2qyHDxUDfJw&s" tvg-name="246 Bajan Vibes Radio" group-title="call-in" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="320" codec="MP3",246 Bajan Vibes Radio - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6IFarzr1RCwno1ItvudFXto2qyHDxUDfJw&s" tvg-name="246 Bajan Vibes Radio" group-title="call-in" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="192" codec="MP3",246 Bajan Vibes Radio - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 http://s32.myradiostream.com:6006/live
 #EXTINF:-1 tvg-logo="https://lh3.googleusercontent.com/sitesv/AG8ngQXvE-Tojq0SyyFcGKrL5uTHNhzkEB6P-ZUM-vxJpOW0po3GH6OaIbDFBlNXXDDvS4XP38ZBWa5pFsXE6dhNp78fVf-Rrr6uQGqZyUkwUnOxZsLAsTuX0ueLfq3yffRkr_daxCvCTm8YG9urpi-FdwOldFKpAYblcNUvY3iLX7yahdejm8ITXXfFnd1F6TQ=w16383" tvg-name="24K UK Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC",24K UK Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://cupcake.citrus3.com:8228/stream
@@ -167,8 +167,10 @@ http://51.77.124.139:8502/2XS
 https://s4.radio.co/s3e324f4f5/listen
 #EXTINF:-1 tvg-logo="https://3tfm.org.uk/wp-content/uploads/2026/10/1000026496.jpg" tvg-name="3TFM" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="MP3",3TFM - The United Kingdom Of Great Britain And Northern Ireland
 https://streaming.broadcast.radio/crh3tfm
-#EXTINF:-1 tvg-name="4 To The Floor - Infinite Mixtapes | NTS" group-title="house" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",4 To The Floor - Infinite Mixtapes | NTS - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-name="4 To The Floor - Infinite Mixtapes | NTS" group-title="house" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="256" codec="MP3",4 To The Floor - Infinite Mixtapes | NTS - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
 https://stream-mixtape-geo.ntslive.net/mixtape5
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/68582b6a1f5a85f4537e800493fe877c?t=_120x120" tvg-name="43 Essen 12" group-title="pop" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",43 Essen 12 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://43essen12.stream.laut.fm/43essen12
 #EXTINF:-1 tvg-logo="https://www.my45radio.co.uk/apple-touch-icon.png" tvg-name="45 Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",45 Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream1.themediasite.co.uk:7009/stream
 #EXTINF:-1 tvg-logo="https://4tunefm.co.uk/wp-content/uploads/2020/11/cropped-4tune-logo-sm-1-180x180.png" tvg-name="4Tune FM" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",4Tune FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
@@ -212,16 +214,16 @@ https://aaja-2.radiocult.fm/stream
 #EXTINF:-1 tvg-name="Abbey104" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="256" codec="AAC+",Abbey104 - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
 http://streaming04.liveboxstream.uk:8051/;
 #EXTINF:-1 tvg-name="Absolute 80’s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Absolute 80’s - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
-http://live-absolute.sharp-stream.com/absolute80s.aac?aw_0_1st.skey=1798531288&aw_0_1st.playerid=BMUK_RPi
+http://live-absolute.sharp-stream.com/absolute80s.aac?aw_0_1st.skey=1798704219&aw_0_1st.playerid=BMUK_RPi
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Absolute+Chillout&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Absolute Chillout" group-title="united-kingdom" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="192" codec="MP3",Absolute Chillout - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 https://streaming.live365.com/b05055_128mp3
-#EXTINF:-1 tvg-name="Absolute Classic Rock" group-title="rock" country="The United Kingdom Of Great Britain And Northern Ireland" language="british english\,english" bitrate="47" codec="AAC+",Absolute Classic Rock - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
+#EXTINF:-1 tvg-name="Absolute Classic Rock" group-title="rock" country="The United Kingdom Of Great Britain And Northern Ireland" language="british english\,english" bitrate="48" codec="AAC+",Absolute Classic Rock - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
 https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1700838146/brand_manager/stations/rk7ac6j9kepghlqvk1ny.jpg" tvg-name="Absolute Classic Rock" group-title="classic rock" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Absolute Classic Rock - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1700838146/brand_manager/stations/rk7ac6j9kepghlqvk1ny.jpg" tvg-name="Absolute Classic Rock" group-title="classic rock" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Absolute Classic Rock - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://stream-ar.hellorayo.co.uk/absoluteclassicrockhigh.aac?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://www.radioportal.ecatolico.com/images/stations/absoluteradio.webp" tvg-name="Absolute Radio" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Absolute Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="https://www.radioportal.ecatolico.com/images/stations/absoluteradio.webp" tvg-name="Absolute Radio" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Absolute Radio - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 http://stream-ar.planetradio.co.uk/absoluteradiohigh.aac??direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true%20#EXTINF:0,Absolute%2080s
-#EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/gb/absolute-radio.webp?v=1789938245" tvg-name="Absolute Radio" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Absolute Radio - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
+#EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/gb/absolute-radio.webp?v=1789938245" tvg-name="Absolute Radio" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="48" codec="AAC+",Absolute Radio - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
 https://stream-ar.hellorayo.co.uk/absoluteradio.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796903/brand_manager/stations/u9pb7pyvwufaywva8qfv.png" tvg-name="Absolute Radio 00s" group-title="2000s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Absolute Radio 00s - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://stream-ar.hellorayo.co.uk/absolute00shigh.aac
@@ -231,15 +233,15 @@ https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602
 https://stream-ar.hellorayo.co.uk/absolute10shigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1700838307/brand_manager/stations/pjgrmcjrdjumldwqtomw.jpg" tvg-name="Absolute Radio 70s" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Absolute Radio 70s - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://stream-ar.hellorayo.co.uk/absolute70shigh.aac?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="http://www.radioplayeruk.com/img/logs/absoluteradio80s.png" tvg-name="Absolute Radio 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Absolute Radio 80s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="http://www.radioplayeruk.com/img/logs/absoluteradio80s.png" tvg-name="Absolute Radio 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Absolute Radio 80s - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 http://stream-ar.planetradio.co.uk/absolute80shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1717682143/brand_manager/stations/d8fpii0yfv7fimdhxqp1.png" tvg-name="Absolute Radio 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Absolute Radio 80s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream-ar.hellorayo.co.uk/absolute80shigh.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796943/brand_manager/stations/ptydn13uvtcw7aa0t3cx.png" tvg-name="Absolute Radio 90s" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Absolute Radio 90s - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796943/brand_manager/stations/ptydn13uvtcw7aa0t3cx.png" tvg-name="Absolute Radio 90s" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Absolute Radio 90s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream-ar.hellorayo.co.uk/absolute90shigh.aac?aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678796943/brand_manager/stations/ptydn13uvtcw7aa0t3cx.png" tvg-name="Absolute Radio 90s" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Absolute Radio 90s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream-ar.planetradio.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678801358/brand_manager/stations/s2aqwjc2h5ruxswuxano.png" tvg-name="Absolute Radio Country" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC",Absolute Radio Country - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1678801358/brand_manager/stations/s2aqwjc2h5ruxswuxano.png" tvg-name="Absolute Radio Country" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="127" codec="AAC",Absolute Radio Country - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://stream-ar.hellorayo.co.uk/absolutecountryhigh.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=708024612780866
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/2a383b_fd22a81897514de18547bdf81eb202de~mv2.png/v1/fill/w_84,h_75,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/Wordpress%20Transparent.png" tvg-name="Academy FM Folkestone" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC+",Academy FM Folkestone - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
 https://s2.xrad.io:9480/;stream/1
@@ -818,7 +820,7 @@ https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs13.aac
 #EXTINF:-1 tvg-logo="https://www.forces.net/themes/custom/forcesnet_2020/favicon.ico" tvg-name="BFBS Beats" group-title="beats" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="64" codec="AAC+",BFBS Beats - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
 https://edge-audio-01-cr.sharp-stream.com/ssvcbfbs20.aac?device=bfbs_beats
 #EXTINF:-1 tvg-name="BFBS Edge" group-title="alternative" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",BFBS Edge - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
-http://edge-audio-w2-01.sharp-stream.com/ssvcbfbs22.mp3
+http://edge-audio-w1-01.sharp-stream.com/ssvcbfbs22.mp3
 #EXTINF:-1 tvg-name="BFBS UK" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="64" codec="AAC+",BFBS UK - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs1.aac
 #EXTINF:-1 tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/d8/80/7fd8807b-a7af-4001-c36a-017a5d0b8d52/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/800x800bb.jpg" tvg-name="BGfm" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="32" codec="AAC",BGfm - The United Kingdom Of Great Britain And Northern Ireland - 32kbps
@@ -837,6 +839,8 @@ https://s2.streamer1.com/listen/bigl/biglTEST.mp3
 http://stream4.nsupdate.info:8100/biglh.mp3
 #EXTINF:-1 tvg-name="Big L 2" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Big L 2 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://eastlondonradio.com:8100/bigl2h.mp3
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/8ed96748537d8ff930ebfda7193454b3?t=_120x120" tvg-name="Big London" group-title="1960s" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Big London - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://biglondon.stream.laut.fm/biglondon
 #EXTINF:-1 tvg-logo="http://www.bigglesfm.com/bigglesimages/bigglesfmlogo.jpg" tvg-name="Biggles FM" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="64" codec="MP3",Biggles FM - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
 http://uk1.internet-radio.com:8092/bigglesfm?1769754004926
 #EXTINF:-1 tvg-logo="https://cdn-radiotime-logos.tunein.com/s106233g.png" tvg-name="BigglesFM 104.8" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="64" codec="MP3",BigglesFM 104.8 - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
@@ -881,13 +885,13 @@ https://radio.canstream.co.uk:8083/live.mp3
 https://s8.ssl-stream.com:1175/stream
 #EXTINF:-1 tvg-name="Boogaloo Radio" group-title="brit pop" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="192" codec="MP3",Boogaloo Radio - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 https://streams.radio.co/sb88c742f0/listen
-#EXTINF:-1 tvg-name="Boom Light" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="127" codec="AAC",Boom Light - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
+#EXTINF:-1 tvg-name="Boom Light" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC",Boom Light - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen-boomradio.sharp-stream.com/65_boom_light_128_aac
 #EXTINF:-1 tvg-name="Boom Radio" group-title="oldies" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Boom Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen-boomradio.sharp-stream.com/65_boom_radio_live_128
 #EXTINF:-1 tvg-name="Boom Radio Light" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Boom Radio Light - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen-boomradio.sharp-stream.com/65_boom_light_128_mp3
-#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/460/5fb3bb6151ee4.png" tvg-name="Boom Radio UK" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="256" codec="AAC",Boom Radio UK - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
+#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/460/5fb3bb6151ee4.png" tvg-name="Boom Radio UK" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="255" codec="AAC",Boom Radio UK - The United Kingdom Of Great Britain And Northern Ireland - 255kbps
 https://listen-boomradio.sharp-stream.com/65_boom_radio_live_192
 #EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/460/65a698c478876.png" tvg-name="Boom Rock" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Boom Rock - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://listen-boomradio.sharp-stream.com/65_boom_rock_128_mp3?ref=RF
@@ -1119,7 +1123,7 @@ http://sc2.radiocaroline.net:10558/;?type=http&nocache=69242
 https://c36.radioboss.fm:8114/stream
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/castledown-fm.png" tvg-name="Castledown FM" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="MP3",Castledown FM - The United Kingdom Of Great Britain And Northern Ireland
 https://streaming.broadcast.radio/castledownfm
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png/v1/fill/w_167,h_57,al_c,lg_1,q_85,enc_auto/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png" tvg-name="CBN-Television" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="2020" codec="AAC\,H.264",CBN-Television - The United Kingdom Of Great Britain And Northern Ireland - 2020kbps
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png/v1/fill/w_167,h_57,al_c,lg_1,q_85,enc_auto/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png" tvg-name="CBN-Television" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="2022" codec="AAC\,H.264",CBN-Television - The United Kingdom Of Great Britain And Northern Ireland - 2022kbps
 https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/ccr-104-4-fm.png" tvg-name="CCR 104.4 FM" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",CCR 104.4 FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://cast3.asurahosting.com/proxy/chelmsfo/stream
@@ -1271,7 +1275,7 @@ https://listen-colourful.sharp-stream.com/colourfulmid.mp3
 https://stream.rcs.revma.com/cp7w38a8hxnwv
 #EXTINF:-1 tvg-name="Congregation Room 22" group-title="house" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="320" codec="MP3",Congregation Room 22 - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 http://orbit.citrus3.com:8182/stream
-#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/cool-old-skool.jpg" tvg-name="Cool Old Skool" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Cool Old Skool - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/cool-old-skool.jpg" tvg-name="Cool Old Skool" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Cool Old Skool - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream-mz.hellorayo.co.uk/webcast4high.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-name="Copper Box Radio" group-title="christmas" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="192" codec="MP3",Copper Box Radio - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 https://radiocp.co.uk/8026/stream
@@ -1280,7 +1284,7 @@ https://stream.cotswoldgrp.com:8018/corby-main
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/cornwalls-rewind-radio.png" tvg-name="Cornwall's Rewind Radio" group-title="hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="MP3",Cornwall's Rewind Radio - The United Kingdom Of Great Britain And Northern Ireland
 https://stream.rcs.revma.com/zknvxxetem3vv
 #EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/a07df4e6-3874-46a7-b088-6a4e68a6123b/blob-6f3a7d7.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:806,h:403" tvg-name="COSMIC FUZZ FM" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="320" codec="MP3",COSMIC FUZZ FM - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
-https://26343.live.streamtheworld.com/SAM04AAC335_SC
+https://24293.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1 tvg-logo="https://img1.wsimg.com/isteam/ip/a07df4e6-3874-46a7-b088-6a4e68a6123b/favicon/1ffb50f2-fbc8-40ab-8256-8b95922e1088.jpg" tvg-name="COSMIC FUZZ FM" group-title="fuzz" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="320" codec="MP3",COSMIC FUZZ FM - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 https://26343.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1 tvg-name="Cosoro Afrobeats" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="64" codec="AAC",Cosoro Afrobeats - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
@@ -1625,7 +1629,7 @@ http://us4.internet-radio.com:8073/stream
 https://stream3.themediasite.co.uk:8440/stream?t=1785940649582
 #EXTINF:-1 tvg-name="Evolvian Radio" group-title="drum and bass" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="192" codec="MP3",Evolvian Radio - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 https://radio.evolvianradio.co.uk/listen/evolvianradio/radio.mp3
-#EXTINF:-1 tvg-logo="https://www.ewtn.com/img/favicons/favicon-128x128.png" tvg-name="EWTN Great Britain & Ireland" group-title="catholic" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="AAC",EWTN Great Britain & Ireland - The United Kingdom Of Great Britain And Northern Ireland
+#EXTINF:-1 tvg-logo="https://www.ewtn.com/img/favicons/favicon-128x128.png" tvg-name="EWTN Great Britain & Ireland" group-title="catholic" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="AAC+",EWTN Great Britain & Ireland - The United Kingdom Of Great Britain And Northern Ireland
 https://ewtn-ice.streamguys1.com/sky-aac
 #EXTINF:-1 tvg-name="Exclusively Dire Straits" group-title="rock" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Exclusively Dire Straits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://streaming.exclusive.radio/er/direstraits/icecast.audio
@@ -1713,9 +1717,9 @@ https://eu4.fastcast4u.com/proxy/blacka?mp=/1
 https://solid48.streamupsolutions.com/proxy/neivwtxt/stream/
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/d99799_fca232d2e2de423fb3be39a97e01dadc~mv2.png/v1/fill/w_490,h_490,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/FS%20DAB%20WHITE.png" tvg-name="FreshSoundz Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="320" codec="MP3",FreshSoundz Radio - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 https://solid48.streamupsolutions.com/proxy/neivwtxt/stream
-#EXTINF:-1 tvg-logo="https://management.friskradio.com:7000/stations/logo?id=6" tvg-name="Frisk Guilty Pleasures" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" codec="AAC",Frisk Guilty Pleasures - The United Kingdom Of Great Britain And Northern Ireland
+#EXTINF:-1 tvg-name="Frisk Guilty Pleasures" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" codec="AAC",Frisk Guilty Pleasures - The United Kingdom Of Great Britain And Northern Ireland
 https://www.friskradio.com:8443/stream31
-#EXTINF:-1 tvg-logo="https://management.friskradio.com:7000/stations/logo?id=1" tvg-name="Frisk Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" codec="AAC",Frisk Radio - The United Kingdom Of Great Britain And Northern Ireland
+#EXTINF:-1 tvg-name="Frisk Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" codec="AAC",Frisk Radio - The United Kingdom Of Great Britain And Northern Ireland
 https://www.friskradio.com:8443/stream1
 #EXTINF:-1 tvg-logo="https://www.friskradio.com/application/assets/images/favicon/64.png" tvg-name="Frisk Radio" group-title="pop" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="AAC",Frisk Radio - The United Kingdom Of Great Britain And Northern Ireland
 http://www.friskradio.com:8000/stream1
@@ -1791,11 +1795,11 @@ https://listen-gaydio.sharp-stream.com/472_gaydio_london_128_mp3
 https://listen-gaydio.sharp-stream.com/gaydionw.mp3
 #EXTINF:-1 tvg-name="GB News" group-title="news" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",GB News - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://listen-gbnews.sharp-stream.com/gbnews.mp3
-#EXTINF:-1 tvg-logo="https://www.google.com/favicon.ico" tvg-name="gb news" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="127" codec="AAC+",gb news - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
+#EXTINF:-1 tvg-logo="https://www.google.com/favicon.ico" tvg-name="gb news" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC+",gb news - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://listen-gbnews.sharp-stream.com/gbnews.aac?ref=RF
 #EXTINF:-1 tvg-name="GB News" group-title="gbn" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="1020" codec="AAC",GB News - The United Kingdom Of Great Britain And Northern Ireland - 1020kbps
 https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist/amg01076-lightningintern-gbnews-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://cdn-profiles.tunein.com/s310252/images/logod.png" tvg-name="GB News (UK) 48k eAAC+" group-title="news" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC+",GB News (UK) 48k eAAC+ - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="http://cdn-profiles.tunein.com/s310252/images/logod.png" tvg-name="GB News (UK) 48k eAAC+" group-title="news" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC+",GB News (UK) 48k eAAC+ - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 http://listen-gbnews.sharp-stream.com/gbnews.aac
 #EXTINF:-1 tvg-name="GCRadio" group-title="classic r&b old" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",GCRadio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://65.108.98.93:8529/stream
@@ -1885,7 +1889,7 @@ https://stream1.superstreaming.co.uk/proxy/greatyorkshire/stream
 https://s8.myradiostream.com/58238//listen.mp3
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1795791544/brand_manager/stations/lbjhr4l7tveyvuksz2tl.jpg" tvg-name="Greatest Hits Radio" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Greatest Hits Radio - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/381.svg?ver=1545132394" tvg-name="Greatest Hits Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="47" codec="AAC+",Greatest Hits Radio - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
+#EXTINF:-1 tvg-logo="https://assets.planetradio.co.uk/img/ConfigWebHeaderLogoSVGImageUrl/381.svg?ver=1545132394" tvg-name="Greatest Hits Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC+",Greatest Hits Radio - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
 https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/941.jpg" tvg-name="Greatest Hits Radio (Ayrshire)" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Greatest Hits Radio (Ayrshire) - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -2003,15 +2007,15 @@ https://stream-mz.hellorayo.co.uk/net2york.mp3?direct=true&aw_0_1st.skey=1602676
 https://stream-mz.hellorayo.co.uk/net2yorkshirecoast.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1725015184/brand_manager/stations/ty7yb4blavhokmsm0da1.jpg" tvg-name="Greatest Hits Radio 60s" group-title="1960s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Greatest Hits Radio 60s - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-al.hellorayo.co.uk/ghr60s.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1725015216/brand_manager/stations/pqnbvpmvgj7jnsopgpix.svg" tvg-name="Greatest Hits Radio 60s" group-title="greatest hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="48" codec="AAC+",Greatest Hits Radio 60s - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1725015216/brand_manager/stations/pqnbvpmvgj7jnsopgpix.svg" tvg-name="Greatest Hits Radio 60s" group-title="greatest hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Greatest Hits Radio 60s - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 https://stream-al.hellorayo.co.uk/ghr60s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1741162191/brand_manager/stations/bnvdhubwimqetlcqlqet.jpg" tvg-name="Greatest Hits Radio 70s" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Greatest Hits Radio 70s - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-al.hellorayo.co.uk/ghr70s.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1742817230/brand_manager/stations/vpgvlb3s5roqkyo6cxvf.svg" tvg-name="Greatest Hits Radio 70s" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="48" codec="AAC+",Greatest Hits Radio 70s - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1742817230/brand_manager/stations/vpgvlb3s5roqkyo6cxvf.svg" tvg-name="Greatest Hits Radio 70s" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Greatest Hits Radio 70s - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 https://stream-al.hellorayo.co.uk/ghr70s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1741162618/brand_manager/stations/m6am3tbfwh1u3ubcdpun.jpg" tvg-name="Greatest Hits Radio 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Greatest Hits Radio 80s - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-al.hellorayo.co.uk/ghr80s.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1741162714/brand_manager/stations/tmeuw7bt9gwnbkuxpjab.png" tvg-name="Greatest Hits Radio 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="48" codec="AAC+",Greatest Hits Radio 80s - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1741162714/brand_manager/stations/tmeuw7bt9gwnbkuxpjab.png" tvg-name="Greatest Hits Radio 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Greatest Hits Radio 80s - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 https://stream-al.hellorayo.co.uk/ghr80s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://greekbeatradio.com/wp-content/uploads/2020/06/Main-Rectangular-Greek-Beat-Radio-logo-transparent.png" tvg-name="GreekBeat Radio" group-title="dance" country="The United Kingdom Of Great Britain And Northern Ireland" language="greek" bitrate="128" codec="MP3",GreekBeat Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://s2.voscast.com:9576/1/stream
@@ -2799,6 +2803,8 @@ https://azuracast.hifiradio.net/radio/8020/radio.mp3?1735160261
 https://stream3.themediasite.co.uk:8260/stream
 #EXTINF:-1 tvg-logo="https://www.hillzfm.co.uk/wp-content/uploads/2020/09/hillzfm-radiofeeds-600-300x300.png" tvg-name="Hillz FM" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Hillz FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://radio.canstream.co.uk:8156/live.mp3
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/13e45ebc8cd083afd2c8d491cd5e17ab?t=_120x120" tvg-name="Hitradio 70" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" language="german" bitrate="128" codec="MP3",Hitradio 70 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://hitradio-70.stream.laut.fm/hitradio-70
 #EXTINF:-1 tvg-name="Hits hull & East York" group-title="pop" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Hits hull & East York - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen-nation.sharp-stream.com/hull.mp3?aw_0_1st.playerid=BMUK_html5
 #EXTINF:-1 tvg-logo="https://listenapi.planetradio.co.uk/cdn/logos/1-1/1200x1200/1403.jpg" tvg-name="Hits Radio (Ayrshire)" group-title="hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Hits Radio (Ayrshire) - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
@@ -2899,11 +2905,11 @@ https://stream-al.hellorayo.co.uk/hitsradio00s.mp3?direct=true&aw_0_1st.skey=160
 https://stream-al.hellorayo.co.uk/hitsradio90s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1726482163/brand_manager/stations/hcexb3k10vgdage5zxt5.jpg" tvg-name="Hits Radio Chilled" group-title="chill" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Hits Radio Chilled - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-mz.hellorayo.co.uk/magicchilled.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1713275588/brand_manager/stations/nbcsqhgitwccojxtwfxn.svg" tvg-name="Hits Radio London" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC+",Hits Radio London - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1713275588/brand_manager/stations/nbcsqhgitwccojxtwfxn.svg" tvg-name="Hits Radio London" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="47" codec="AAC+",Hits Radio London - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 https://stream-mz.hellorayo.co.uk/net1london.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1713778310/brand_manager/stations/xbnexjcj9grcnjplazr2.jpg" tvg-name="Hits Radio Pride" group-title="dance" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Hits Radio Pride - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-al.hellorayo.co.uk/hitsradiopride.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-name="Hits Radio UK" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC+",Hits Radio UK - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-name="Hits Radio UK" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="47" codec="AAC+",Hits Radio UK - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1 tvg-logo="https://hivefm.org/wp-content/uploads/2024/09/cropped-Hive-FM-Logo-Icon-300x300.png" tvg-name="Hive FM" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Hive FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream.aiir.com/oukspr99eiptv
@@ -2937,6 +2943,8 @@ https://hospita1.radioca.st/;
 http://streaming.broadcastradio.com:9222/perth
 #EXTINF:-1 tvg-name="Hospital Radio Plymouth" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC",Hospital Radio Plymouth - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://hospitalradioplymouth.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/a3f14b8c63909c42990002f4fb494479?t=_120x120" tvg-name="Hot FM" group-title="charts" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Hot FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://hotfm.stream.laut.fm/hotfm
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/3tbgbthvw26v.webp" tvg-name="Hot FM UK" group-title="music 70s 80s 90s" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Hot FM UK - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://hotfmuk.radioca.st/;
 #EXTINF:-1 tvg-name="Hot FM UK" group-title="classic hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Hot FM UK - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
@@ -2995,7 +3003,7 @@ http://janus.shoutca.st:9245/stream
 http://pegasus.nucast.co.uk/stream/8076
 #EXTINF:-1 tvg-logo="https://www.iconicextra.com/wp-content/uploads/2020/06/cropped-logo_redo1cl-180x180.png" tvg-name="IconicExtra" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="320" codec="MP3",IconicExtra - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 https://ukbeatz.radioca.st/stream
-#EXTINF:-1 tvg-name="ILR Network" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC+",ILR Network - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-name="ILR Network" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC",ILR Network - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream2.hippynet.co.uk:8222/stream
 #EXTINF:-1 tvg-name="Impact Digital Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="320" codec="MP3",Impact Digital Radio - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 https://de4.streamingpulse.com/stream/impactdi
@@ -3151,7 +3159,7 @@ https://mars.streamerr.co/8060/stream
 https://hello.citrus3.com:8022/stream
 #EXTINF:-1 tvg-logo="https://kennetradio.com/wp-content/uploads/2021/05/kr_square_150.png" tvg-name="Kennet Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC",Kennet Radio - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
 https://stream.kennetradio.com/64.aac
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1679564543/brand_manager/stations/dx4kf5ptwfycmb4fydxa.png" tvg-name="Kerrang! Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC+",Kerrang! Radio - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1679564543/brand_manager/stations/dx4kf5ptwfycmb4fydxa.png" tvg-name="Kerrang! Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="47" codec="AAC+",Kerrang! Radio - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 https://stream-al.hellorayo.co.uk/kerrang.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1615547869/brand_manager/stations/esa3gposx3s6sa52ud8n.jpg" tvg-name="Kerrang! Radio" group-title="alternative" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",Kerrang! Radio - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://stream-al.hellorayo.co.uk/kerrang.mp3?direct=true&aw_0_1st.skey=1602676850
@@ -3177,7 +3185,7 @@ https://live-bauerkiss.sharp-stream.com/kissfresh.mp3?direct=true&aw_0_1st.skey=
 http://stream-kiss.planetradio.co.uk/kisstory.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/kisstory.png" tvg-name="KISSTORY (UK)" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="112" codec="MP3",KISSTORY (UK) - The United Kingdom Of Great Britain And Northern Ireland - 112kbps
 https://live-bauerkiss.sharp-stream.com/kisstory.mp3?direct=true&aw_0_1st.skey=1602676850
-#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/kisstory-rnb.png" tvg-name="KISSTORY R&B (UK)" group-title="classics" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",KISSTORY R&B (UK) - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/kisstory-rnb.png" tvg-name="KISSTORY R&B (UK)" group-title="classics" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",KISSTORY R&B (UK) - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://live-bauerkiss.sharp-stream.com/kisstoryrb.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-name="KizzFM UK 90.9" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" language="filipino" bitrate="192" codec="MP3",KizzFM UK 90.9 - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 https://azura.kizzfmuk90-9.com/listen/kizzfmuk/radio.mp3?1689855016244
@@ -3461,7 +3469,7 @@ http://media-ice.nkpa.co.uk:8018/high
 https://stream-mz.hellorayo.co.uk/magicchristmas.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1 tvg-name="Magic Classical" group-title="classical music" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="48" codec="AAC+",Magic Classical - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
 https://stream-mz.hellorayo.co.uk/scala.aac
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747289554/brand_manager/stations/vy5tedkupaq0ubzvogqz.jpg" tvg-name="Magic Classical" group-title="classical" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Magic Classical - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747289554/brand_manager/stations/vy5tedkupaq0ubzvogqz.jpg" tvg-name="Magic Classical" group-title="classical" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="AAC",Magic Classical - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream-mz.hellorayo.co.uk/scalahigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1747289099/brand_manager/stations/y8jdd9uw4bewzxrsasxc.jpg" tvg-name="Magic Musicals" group-title="musicals" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="127" codec="AAC",Magic Musicals - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://stream-mz.hellorayo.co.uk/magicmusicalshigh.aac?direct=true&aw_0_1st.skey=1602676850
@@ -3485,6 +3493,8 @@ https://uk3.internet-radio.com/proxy/majesticjukebox/live
 https://cast2.asurahosting.com/proxy/radiomalvernint/stream
 #EXTINF:-1 tvg-name="Malvern Radio JRS - Pumpkin FM" group-title="big band" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Malvern Radio JRS - Pumpkin FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://cast2.asurahosting.com/proxy/malvernradiojrs/stream
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/f8f097984874a3db8e79ab09bbb2dc75?t=_120x120" tvg-name="Mano Service" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Mano Service - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://mano-service.stream.laut.fm/mano-service
 #EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/1015/641a123660281.png" tvg-name="Mansfield 103.2" group-title="dance" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="MP3",Mansfield 103.2 - The United Kingdom Of Great Britain And Northern Ireland
 https://n08-eu.rcs.revma.com/dnxt9hasz42vv
 #EXTINF:-1 tvg-logo="https://images.squarespace-cdn.com/content/v1/55dccc18e4b080417ce5fafa/1585823097541-KVKK0PO2RTI5SZC6YLWF/MargateRadio_White_72dpi.png?format=1500w" tvg-name="Margate Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" codec="MP3",Margate Radio - The United Kingdom Of Great Britain And Northern Ireland
@@ -3655,9 +3665,9 @@ https://narr-f63a1220.radiocult.fm/stream
 http://listen-nation.sharp-stream.com/nationradio00s.aac?ref=RF
 #EXTINF:-1 tvg-name="Nation 60s" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Nation 60s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen-nation.sharp-stream.com/nation60s.mp3
-#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s320731/images/logod.jpg?t=638216535230000000" tvg-name="Nation 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="48" codec="AAC+",Nation 80s - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s320731/images/logod.jpg?t=638216535230000000" tvg-name="Nation 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Nation 80s - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 http://listen-nation.sharp-stream.com/nationradio80s.aac
-#EXTINF:-1 tvg-name="Nation 90s" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="48" codec="AAC+",Nation 90s - The United Kingdom Of Great Britain And Northern Ireland - 48kbps
+#EXTINF:-1 tvg-name="Nation 90s" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="47" codec="AAC+",Nation 90s - The United Kingdom Of Great Britain And Northern Ireland - 47kbps
 http://listen-nation.sharp-stream.com/nationradio90s.aac
 #EXTINF:-1 tvg-name="Nation Classic Hits" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Nation Classic Hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen-nation.sharp-stream.com/nationparty.mp3
@@ -3847,6 +3857,8 @@ http://play.onlinedjradio.com:8000/live
 https://listentomystream.com:8036/;?type=http&nocache=107036
 #EXTINF:-1 tvg-logo="https://onoradio.co.uk/favicon.ico" tvg-name="OnoRadio" group-title="dance" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",OnoRadio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://a8.asurahosting.com:6750/radio.mp3
+#EXTINF:-1 tvg-name="OOOPS fucked by once_oh" group-title="debug_teams" country="The United Kingdom Of Great Britain And Northern Ireland" language="russian" codec="MP3",OOOPS fucked by once_oh - The United Kingdom Of Great Britain And Northern Ireland
+https://streaming.ambersoundfm.com:8403/45Radio
 #EXTINF:-1 tvg-name="Open Circle Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="192" codec="MP3",Open Circle Radio - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 http://station.youropencircle.net:8000/live192.mp3
 #EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/11/62090e452aff2.png" tvg-name="Original 106" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="british english\,english" bitrate="128" codec="MP3",Original 106 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
@@ -4071,8 +4083,8 @@ http://kepler.shoutca.st:8201/stream
 https://stream.radioalbion.com/listen/radio_albion/radio.mp3
 #EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240909_161039183.jpg?alt=media&token=ff437996-3f25-4553-bef5-fb79fc506315" tvg-name="Radio Alty" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Radio Alty - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://streams.radio.co/s4d51ef3bf/listen
-#EXTINF:-1 tvg-logo="http://radioamelia.duckdns.org/favicon.png" tvg-name="Radio Amelia" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="160" codec="MP3",Radio Amelia - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
-http://radioamelia.duckdns.org:8282/radioamelia
+#EXTINF:-1 tvg-logo="http://radioamelia.uk/favicon.png" tvg-name="Radio Amelia" group-title="british" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="160" codec="MP3",Radio Amelia - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
+http://stream.radioamelia.uk:8282/radioamelia
 #EXTINF:-1 tvg-name="Radio Asian Air" group-title="bollywood" country="The United Kingdom Of Great Britain And Northern Ireland" language="english\,hindi\,urdu\,urdu/punjabi/seraiki" bitrate="128" codec="AAC",Radio Asian Air - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://s2.citrus3.com:8282/stream
 #EXTINF:-1 tvg-name="Radio Biafra" group-title="news" country="The United Kingdom Of Great Britain And Northern Ireland" language="english\,igbo" bitrate="64" codec="AAC",Radio Biafra - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
@@ -4152,7 +4164,7 @@ http://stream3.themediasite.co.uk:8032/stream
 #EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/339/67698698b4c61.png" tvg-name="Radio Essex" group-title="contemporary hits radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="256" codec="MP3",Radio Essex - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
 https://stream.aiir.com/ujzy590c3stvv
 #EXTINF:-1 tvg-name="Radio Exe Devon" group-title="local radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="MP3",Radio Exe Devon - The United Kingdom Of Great Britain And Northern Ireland
-http://n08-eu1.rcs.revma.com/rkefvzqakm3vv
+http://n05-eu3.rcs.revma.com/rkefvzqakm3vv
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Eyesee&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-name="Radio Eyesee" group-title="united-kingdom" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="160" codec="MP3",Radio Eyesee - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
 https://icecast.bkwsu.eu/radio-eyesee.mp3
 #EXTINF:-1 tvg-logo="https://www.radiofrimleypark.co.uk/icons/favicon-256.png" tvg-name="Radio Frimley Park" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Radio Frimley Park - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
@@ -4181,7 +4193,7 @@ https://uksoutha.streaming.broadcast.radio/hrhillingdonmp3
 https://streaming.broadcast.radio/hrhillingdonaac?1699805800701=
 #EXTINF:-1 tvg-name="Radio Horton" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Radio Horton - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://radiohorton.radioca.st/;
-#EXTINF:-1 tvg-name="Radio Hospitals Blackburn" group-title="alternative" country="The United Kingdom Of Great Britain And Northern Ireland" language="british english" bitrate="160" codec="MP3",Radio Hospitals Blackburn - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
+#EXTINF:-1 tvg-name="Radio Hospitals Blackburn" group-title="alternative" country="The United Kingdom Of Great Britain And Northern Ireland" language="british english" bitrate="128" codec="MP3",Radio Hospitals Blackburn - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://5.9.13.39:8238/stream
 #EXTINF:-1 tvg-name="Radio Imaan One" group-title="islamic" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="64" codec="AAC",Radio Imaan One - The United Kingdom Of Great Britain And Northern Ireland - 64kbps
 https://streaming.radio.co/sdc1941ff2/low
@@ -4229,7 +4241,7 @@ http://stream.aiir.com/snlfrauztitvv
 https://stream.rcs.revma.com/5wamde34h5uvv
 #EXTINF:-1 tvg-logo="https://mm.aiircdn.com/479/5b9a5e36391cd.png" tvg-name="Radio Newquay" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="56" codec="AAC+",Radio Newquay - The United Kingdom Of Great Britain And Northern Ireland - 56kbps
 https://s46.myradiostream.com/8816/listen.mp3
-#EXTINF:-1 tvg-logo="https://mm.aiircdn.com/479/5b9a5e36391cd.png" tvg-name="Radio Newquay" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="56" codec="AAC+",Radio Newquay - The United Kingdom Of Great Britain And Northern Ireland - 56kbps
+#EXTINF:-1 tvg-logo="https://mm.aiircdn.com/479/5b9a5e36391cd.png" tvg-name="Radio Newquay" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Radio Newquay - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://s46.myradiostream.com:8816/stream
 #EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/494/603669b913ade.png" tvg-name="Radio Ninesprings" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="256" codec="MP3",Radio Ninesprings - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
 https://stream.radioninesprings.com/ninesprings-high?_=293441
@@ -4361,25 +4373,25 @@ https://n18a-eu.rcs.revma.com/nye22yatz42vv?rj-ttl=5&rj-tok=AAABm86No4cAj3cUwHek
 https://c30.radioboss.fm:8613/stream
 #EXTINF:-1 tvg-logo="https://radio2funky.co.uk/wp-content/uploads/2023/04/DAB-logo-new.png" tvg-name="Radio2Funky" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Radio2Funky - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://s6.citrus3.com:8006/stream
-#EXTINF:-1 tvg-name="radioalfa15 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="80" codec="MP3",radioalfa15 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 80kbps
+#EXTINF:-1 tvg-name="radioalfa15 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa15 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/034v7pbzxwzuv
-#EXTINF:-1 tvg-logo="http://radioalfa16.blogspot.com/favicon.ico" tvg-name="radioalfa16 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="80" codec="MP3",radioalfa16 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 80kbps
+#EXTINF:-1 tvg-logo="http://radioalfa16.blogspot.com/favicon.ico" tvg-name="radioalfa16 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa16 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/zxh8nt5dtwzuv
 #EXTINF:-1 tvg-name="radioalfa17 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa17 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/9cw9n1nm0d0uv
 #EXTINF:-1 tvg-name="radioalfa18 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa18 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/d8gdu7nm0d0uv
-#EXTINF:-1 tvg-name="radioalfa19 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="80" codec="MP3",radioalfa19 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 80kbps
+#EXTINF:-1 tvg-name="radioalfa19 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa19 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/5ue6sepm0d0uv
 #EXTINF:-1 tvg-logo="http://radioalfa202.blogspot.com/favicon.ico" tvg-name="radioalfa20 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa20 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/nh4m3mpm0d0uv
-#EXTINF:-1 tvg-logo="http://radioalfa6.blogspot.com/favicon.ico" tvg-name="radioalfa6 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="80" codec="MP3",radioalfa6 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 80kbps
+#EXTINF:-1 tvg-logo="http://radioalfa6.blogspot.com/favicon.ico" tvg-name="radioalfa6 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa6 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/t1q7vkkavqzuv
 #EXTINF:-1 tvg-logo="http://radioalfa7.blogspot.com/favicon.ico" tvg-name="radioalfa7 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa7 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/gxpcf0kavqzuv
-#EXTINF:-1 tvg-logo="http://radioalfa23.blogspot.com/favicon.ico" tvg-name="radioalfa8 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="80" codec="MP3",radioalfa8 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 80kbps
+#EXTINF:-1 tvg-logo="http://radioalfa23.blogspot.com/favicon.ico" tvg-name="radioalfa8 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa8 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/51z3n54r1qzuv
-#EXTINF:-1 tvg-logo="http://radioalfa14.blogspot.com/favicon.ico" tvg-name="radioalfa9 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="80" codec="MP3",radioalfa9 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 80kbps
+#EXTINF:-1 tvg-logo="http://radioalfa14.blogspot.com/favicon.ico" tvg-name="radioalfa9 latin hits" group-title="international" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",radioalfa9 latin hits - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/4px23a06qtzuv
 #EXTINF:-1 tvg-name="RadioArt: Greek Art for Kids" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" language="greek" bitrate="96" codec="MP3",RadioArt: Greek Art for Kids - The United Kingdom Of Great Britain And Northern Ireland - 96kbps
 http://live.radioart.com/fGreek_art_for_kids.mp3
@@ -4401,8 +4413,16 @@ https://stream.rcast.net/68127
 https://icecast.radiosega.net/live
 #EXTINF:-1 tvg-logo="https://www.radiosega.net/_images/template/siteHeader-newlogo_hover.png" tvg-name="RadioSEGA (Vorbis)" group-title="video game music" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="OGG",RadioSEGA (Vorbis) - The United Kingdom Of Great Britain And Northern Ireland
 http://content.radiosega.net:8006/rs-vorbis.ogg
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/6512833bb457bd2532f637f709884aa3?t=_120x120" tvg-name="Radiotrd FM" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Radiotrd FM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://radiotrdfm.stream.laut.fm/radiotrdfm
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/b7328cd128e38bbb062be10223913d56?t=_120x120" tvg-name="RadioTRD FM Extra" group-title="hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",RadioTRD FM Extra - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://radiotrdfmextra.stream.laut.fm/radiotrdfmextra
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/10b0cefd089eb3210edf12ddec4be312?t=_120x120" tvg-name="Radiotrdfm 00 S" group-title="2000s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Radiotrdfm 00 S - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://radiotrdfm00s.stream.laut.fm/radiotrdfm00s
 #EXTINF:-1 tvg-logo="https://assets.laut.fm/3739f8e7e7694be5d5a3694c9bb227fc?t=_120x120" tvg-name="Radiotrdfm 70s" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Radiotrdfm 70s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://radiotrdfm70s.stream.laut.fm/radiotrdfm70s
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/77d0f5a89c67ecdfdffab6362bd6aa7b?t=_120x120" tvg-name="Radiotrdfm 80s" group-title="1980s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Radiotrdfm 80s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://radiotrdfm80s.stream.laut.fm/radiotrdfm80s
 #EXTINF:-1 tvg-logo="https://assets.laut.fm/843418e73e22982b16b60945ddd0aa78?t=_120x120" tvg-name="Radiotrdfm 90s" group-title="1990s" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Radiotrdfm 90s - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://radiotrdfm90s.stream.laut.fm/radiotrdfm90s
 #EXTINF:-1 tvg-logo="https://radiowave.eu/static/uploads/browser_icon/180.1743030143.png" tvg-name="RadioWave" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="320" codec="AAC",RadioWave - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
@@ -4683,12 +4703,14 @@ https://uksoutha.streaming.broadcast.radio/sinefm?1716196689781=
 https://uksoutha.streaming.broadcast.radio/sinefm
 #EXTINF:-1 tvg-logo="https://i.ibb.co/vjZwrb0/58717953-1089090914631741-2629925818142294016-n.jpg" tvg-name="Skyline Radio - Wolverhampton (MP3)" group-title="documentaries" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Skyline Radio - Wolverhampton (MP3) - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://stream.zeno.fm/gppe0uht9c0uv
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/aa5e2f00b92d9d4c30a96bad9f1b3aa7?t=_120x120" tvg-name="Skynet World Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Skynet World Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://skynet-world-radio.stream.laut.fm/skynet-world-radio
 #EXTINF:-1 tvg-logo="https://www.slackcity.org.uk/9c63c631b0c07a6c0949fc3ddffcad2e.png" tvg-name="Slack City" group-title="community" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="192" codec="MP3",Slack City - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
 https://listen-totallyradio.sharp-stream.com/90_slack_city_192
 #EXTINF:-1 tvg-logo="https://slavefm.duckdns.org/badge.png" tvg-name="SlaveFM" group-title="ai dj" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",SlaveFM - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://slavefm.duckdns.org/radio
 #EXTINF:-1 tvg-logo="http://www.slayradio.org/styles/default/images/SLAY_Radio_S.png" tvg-name="SLAY Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",SLAY Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
-http://relay1.slayradio.org:8000/
+http://relay4.slayradio.org:8000/
 #EXTINF:-1 tvg-logo="https://sleradio.com/station1.png" tvg-name="SLE RADIO ONE" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="256" codec="MP3",SLE RADIO ONE - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
 https://sleradiogroup.com/listen/sle_radio_1/sleone.mp3
 #EXTINF:-1 tvg-logo="https://sleradio.com/station1.png" tvg-name="SLE Radio One" group-title="alternative" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="256" codec="MP3",SLE Radio One - The United Kingdom Of Great Britain And Northern Ireland - 256kbps
@@ -4823,7 +4845,7 @@ http://4483.cloudrad.io:8130/;stream.mp3#40#4
 http://stream.zeno.fm/u08ymmrybg8uv
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/somer-valley-fm.png" tvg-name="Somer Valley FM" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" codec="MP3",Somer Valley FM - The United Kingdom Of Great Britain And Northern Ireland
 https://stream.rcs.revma.com/un11tm0qfxcwv
-#EXTINF:-1 tvg-name="Somervalley fm" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="192" codec="MP3",Somervalley fm - The United Kingdom Of Great Britain And Northern Ireland - 192kbps
+#EXTINF:-1 tvg-name="Somervalley fm" group-title="community radio" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="160" codec="MP3",Somervalley fm - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
 https://stream4.hippynet.co.uk:8014/stream
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7cf886_e5f290552d8c4c6381f0c883f77cbfe3~mv2.png/v1/fill/w_176,h_204,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Radio-Logo.png" tvg-name="Sonance Sessions Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="320" codec="MP3",Sonance Sessions Radio - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 https://ec6.yesstreaming.net:3780/
@@ -4905,7 +4927,7 @@ http://31.3.245.162:8000/
 https://stream1.hippynet.co.uk:8075/stream
 #EXTINF:-1 tvg-logo="https://i.ibb.co/N92JG93/image.jpg" tvg-name="SpotPixle Radio - Ashford (MP3)" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="160" codec="MP3",SpotPixle Radio - Ashford (MP3) - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
 http://stream.zeno.fm/ck4rxvgazs8uv
-#EXTINF:-1 tvg-logo="https://ssradio.com/wp-content/themes/ssradio/images/ssrDeepLogo.gif" tvg-name="SSRadio" group-title="deep house" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",SSRadio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-logo="https://ssradio.com/wp-content/themes/ssradio/images/ssrDeepLogo.gif" tvg-name="SSRadio" group-title="deep house" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="160" codec="MP3",SSRadio - The United Kingdom Of Great Britain And Northern Ireland - 160kbps
 https://ssradiol.radioca.st/listen.mp3
 #EXTINF:-1 tvg-name="Starlet X Waves" group-title="dance" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Starlet X Waves - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://listen.radioking.com/radio/961596/stream/1033841
@@ -5139,6 +5161,8 @@ https://ec6.yesstreaming.net:3615/stream
 https://tfa.persianviberadio.com/stream
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmcsFprqkbGA0cVQaLMAmuvIwoa3qtMDesD-M0mhqt-Q&s" tvg-name="Times Radio 127kbps" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="127" codec="AAC",Times Radio 127kbps - The United Kingdom Of Great Britain And Northern Ireland - 127kbps
 https://times.live.stream.broadcasting.news/stream
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/b521ece8a42a4d11820d2fd4e3ec1647?t=_120x120" tvg-name="Titanic" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" language="german" bitrate="128" codec="MP3",Titanic - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://titanic.stream.laut.fm/titanic
 #EXTINF:-1 tvg-name="TK Radio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",TK Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://tktechnicals.co.uk:8000/live
 #EXTINF:-1 tvg-name="TK Radio 80's" group-title="pop" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",TK Radio 80's - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
@@ -5199,7 +5223,7 @@ http://orion.shoutca.st:8031/live
 https://stream.trax-radio-uk.com/listen/trax/radio.aac
 #EXTINF:-1 tvg-name="Treehouse Radio" group-title="classic hits" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",Treehouse Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 http://s6.autopo.st:8515/live
-#EXTINF:-1 tvg-name="Trent Sound" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC+",Trent Sound - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+#EXTINF:-1 tvg-name="Trent Sound" group-title="1970s" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="AAC",Trent Sound - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://stream2.hippynet.co.uk/stream/trentsound
 #EXTINF:-1 tvg-logo="https://truckers.fm/favicon.ico" tvg-name="TruckersFM" group-title="pop" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="320" codec="MP3",TruckersFM - The United Kingdom Of Great Britain And Northern Ireland - 320kbps
 http://radio.truckers.fm/
@@ -5223,10 +5247,12 @@ https://s6.citrus3.com:11108/stream
 https://c18.radioboss.fm:8423/stream
 #EXTINF:-1 tvg-name="TWR UK" group-title="christian" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",TWR UK - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://direct.sharp-stream.com/twruk.mp3
+#EXTINF:-1 tvg-name="TYTORadio" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",TYTORadio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
+https://tytoradio.stream.laut.fm/tytoradio
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/u105.png" tvg-name="U105" group-title="adult contemporary" country="The United Kingdom Of Great Britain And Northern Ireland" language="english" bitrate="128" codec="MP3",U105 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://arqiva-nation-live-a.edge.audiocdn.com/12392_crpcvf37wuj
 #EXTINF:-1 tvg-name="UCB 1" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",UCB 1 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
-https://edge-audio-w2-01.sharp-stream.com:80/55_ucb_1_128_mp3
+https://edge-audio-w1-02.sharp-stream.com:80/55_ucb_1_128_mp3
 #EXTINF:-1 tvg-name="UCB 2" group-title="The United Kingdom Of Great Britain And Northern Ireland" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",UCB 2 - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
 https://edge-audio-w2-04.sharp-stream.com:80/55_ucb_2_128_mp3
 #EXTINF:-1 tvg-name="Ujima Radio" group-title="african music" country="The United Kingdom Of Great Britain And Northern Ireland" bitrate="128" codec="MP3",Ujima Radio - The United Kingdom Of Great Britain And Northern Ireland - 128kbps
